@@ -479,18 +479,52 @@ def load_projects():
     cis.has_non_mappable_comments = False
     cis.has_non_mappables = False
 
+    iso = ExternalControl()
+    iso.id = "iso"
+    iso.label = "ISO 27001"
+    iso.description = """
+    ISO/IEC 27001 is an international standard for establishing, implementing, maintaining, and continually improving an information security management system (ISMS). The Annex A security controls, derived from ISO/IEC 27002, support the management of information security risk. These mappings connect ISO/IEC 27001 security controls to real-world adversary behaviors as described in the MITRE ATT&CK® knowledge base. This connection enables organizations to integrate threat intelligence into the ISMS risk assessment and treatment process, identify potential gaps in security control coverage, and inform the selection and implementation of security controls.
+    """
+    iso.attackDomains = ["Enterprise"]
+    iso.attackDomain = csa_ccm.attackDomains[0]
+    iso.attackVersions = ["19.1"]
+    iso.attackVersion = csa_ccm.attackVersions[0]
+    iso.versions = ["2022"]
+    iso.validVersions = [
+        ("2022", "19.1", "Enterprise"),
+    ]
+    iso.mappings = []
+    iso.resources = [
+        {
+            "link": "about/methodology/",
+            "label": "Mapping Methodology",
+        },
+        {
+            "link": "about/methodology/iso-scope/",
+            "label": "Mapping Scope",
+        },
+        {
+            "link": "https://www.iso.org/standard/54534.html",
+            "label": "ISO 27001 (External link)",
+            "external": True,
+        },
+    ]
+    iso.has_non_mappable_comments = False
+    iso.has_non_mappables = False
+
     projects = [
+        iso,
         cis,
-        csa_ccm,
-        cri_profile,
-        intel_vpro,
-        nist,
-        kev,
-        veris,
-        azure,
-        gcp,
-        aws,
-        m365,
+        # csa_ccm,
+        # cri_profile,
+        # intel_vpro,
+        # nist,
+        # kev,
+        # veris,
+        # azure,
+        # gcp,
+        # aws,
+        # m365,
     ]
     return projects
 
