@@ -36,7 +36,6 @@
             "attack_object_name": "Exfiltration Over Physical Medium",
             "capability_group": "5",
             "comments": "Acceptable use rules can help mitigate exfiltration over physical media through restricting unauthorized copying and transfer of sensitive information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -48,7 +47,6 @@
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "8",
             "comments": "Restrictions on external sharing and cross-account transfers can prevent adversaries from moving information into cloud accounts under their control.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -60,7 +58,6 @@
             "attack_object_name": "Data Encrypted for Impact",
             "capability_group": "8",
             "comments": "Filesystem authorization boundaries can prevent ransomware from encrypting resources for which the compromised identity lacks modification privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -72,7 +69,6 @@
             "attack_object_name": "Lifecycle-Triggered Deletion",
             "capability_group": "8",
             "comments": "Restricting cloud storage lifecycle management permissions can prevent adversaries from configuring policies that automatically destroy stored objects.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -84,7 +80,6 @@
             "attack_object_name": "Data Destruction",
             "capability_group": "8",
             "comments": "Enforcing modification and deletion permissions can prevent adversaries from overwriting or destroying protected files and records.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -96,7 +91,6 @@
             "attack_object_name": "Stored Data Manipulation",
             "capability_group": "8",
             "comments": "Restrictive write permissions can prevent unauthorized alteration of stored records and files.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -108,7 +102,6 @@
             "attack_object_name": "Data Manipulation",
             "capability_group": "8",
             "comments": "Resource-level modification restrictions can prevent adversaries from tampering with information to influence business processes or conceal activity.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -120,7 +113,6 @@
             "attack_object_name": "Linux and Mac Permissions",
             "capability_group": "8",
             "comments": "Unauthorized changes to filesystem ownership and permission settings can be prevented through appropriate authorization boundaries.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -132,7 +124,6 @@
             "attack_object_name": "Windows Permissions",
             "capability_group": "8",
             "comments": "Restricting ownership changes and security descriptor modification can prevent adversaries from bypassing Windows filesystem permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -144,7 +135,6 @@
             "attack_object_name": "File and Directory Permissions Modification",
             "capability_group": "8",
             "comments": "Limiting ownership and permission management capabilities prevents adversaries from weakening filesystem protections.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -156,7 +146,6 @@
             "attack_object_name": "SSH Authorized Keys",
             "capability_group": "8",
             "comments": "Protecting SSH authentication files against unauthorized modification can prevent adversaries from introducing keys for persistent access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -168,7 +157,6 @@
             "attack_object_name": "Chat Messages",
             "capability_group": "8",
             "comments": "Restricting conversation visibility can prevent adversaries from retrieving authentication secrets exposed within private messaging channels.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -180,7 +168,6 @@
             "attack_object_name": "Private Keys",
             "capability_group": "8",
             "comments": "Unauthorized retrieval of private key material can be prevented through filesystem protections and key encryption.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -192,7 +179,6 @@
             "attack_object_name": "Credentials In Files",
             "capability_group": "8",
             "comments": "Enforcing restrictive file permissions reduces opportunities for adversaries to retrieve credentials stored in configuration files and other documents.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -204,7 +190,6 @@
             "attack_object_name": "Unsecured Credentials",
             "capability_group": "8",
             "comments": "Restrictive permissions and cryptographic protections can limit adversary access to exposed authentication material.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -216,7 +201,6 @@
             "attack_object_name": "File and Directory Discovery",
             "capability_group": "8",
             "comments": "Restricting directory enumeration permissions can prevent adversaries from identifying protected filesystem resources.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -228,7 +212,6 @@
             "attack_object_name": "Automated Collection",
             "capability_group": "8",
             "comments": "Application-specific authorization can prevent unauthorized scripts and automated tools from retrieving protected datasets.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -240,7 +223,6 @@
             "attack_object_name": "Email Forwarding Rule",
             "capability_group": "8",
             "comments": "Where external forwarding is technically prohibited, adversaries can be prevented from automatically redirecting sensitive correspondence to accounts they control.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -252,7 +234,6 @@
             "attack_object_name": "Remote Email Collection",
             "capability_group": "8",
             "comments": "Conditional access and mailbox permissions can restrict adversaries from retrieving email through remote services.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -264,7 +245,6 @@
             "attack_object_name": "Local Email Collection",
             "capability_group": "8",
             "comments": "Protecting locally stored mailbox files through restrictive permissions and encryption can prevent unauthorized email extraction.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -276,7 +256,6 @@
             "attack_object_name": "Email Collection",
             "capability_group": "8",
             "comments": "Mailbox authorization and message encryption can restrict adversary collection of confidential correspondence.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -288,7 +267,6 @@
             "attack_object_name": "Network Device Configuration Dump",
             "capability_group": "8",
             "comments": "Limiting configuration retrieval permissions can prevent adversaries from extracting network device settings.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -300,7 +278,6 @@
             "attack_object_name": "SNMP (MIB Dump)",
             "capability_group": "8",
             "comments": "Authentication requirements and SNMP view restrictions can prevent unauthorized retrieval of management information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -312,7 +289,6 @@
             "attack_object_name": "Data from Configuration Repository",
             "capability_group": "8",
             "comments": "Restricting access to network management repositories can prevent adversaries from collecting sensitive device configuration data.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -324,7 +300,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "8",
             "comments": "Disabling public access and enforcing granular object permissions can prevent adversaries from collecting confidential cloud-hosted data.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -336,7 +311,6 @@
             "attack_object_name": "Databases",
             "capability_group": "8",
             "comments": "Database permission boundaries can prevent adversaries from querying or extracting restricted records.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -348,7 +322,6 @@
             "attack_object_name": "Messaging Applications",
             "capability_group": "8",
             "comments": "Private channel membership restrictions can prevent adversaries from collecting confidential conversations and shared files.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -360,7 +333,6 @@
             "attack_object_name": "Customer Relationship Management Software",
             "capability_group": "8",
             "comments": "Record-level authorization can constrain the customer and business information available to adversaries.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -372,7 +344,6 @@
             "attack_object_name": "Code Repositories",
             "capability_group": "8",
             "comments": "Limiting repository membership and read permissions reduces opportunities for adversaries to retrieve proprietary source code.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -384,7 +355,6 @@
             "attack_object_name": "Sharepoint",
             "capability_group": "8",
             "comments": "Unauthorized document collection may be prevented through granular site, library, and file permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -396,7 +366,6 @@
             "attack_object_name": "Confluence",
             "capability_group": "8",
             "comments": "Enforcing space and page permissions can prevent adversaries from retrieving restricted documentation within Confluence.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -408,7 +377,6 @@
             "attack_object_name": "Data from Information Repositories",
             "capability_group": "8",
             "comments": "Repository-level authorization reduces opportunities for adversaries to mine confidential business information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -420,7 +388,6 @@
             "attack_object_name": "Data from Removable Media",
             "capability_group": "8",
             "comments": "Encrypting sensitive files on portable storage can prevent adversaries from collecting their contents without the necessary decryption credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -432,7 +399,6 @@
             "attack_object_name": "Data from Network Shared Drive",
             "capability_group": "8",
             "comments": "Granular network share permissions limit the files an adversary can retrieve using a compromised identity.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -444,7 +410,6 @@
             "attack_object_name": "Data from Local System",
             "capability_group": "8",
             "comments": "Filesystem permissions and encryption with separately protected keys can prevent adversaries from retrieving sensitive local files",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -456,7 +421,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "8",
             "comments": "Evaluating device trust and connection context can restrict the abuse of compromised cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -468,7 +432,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "8",
             "comments": "Conditional access policies can prevent adversaries from using compromised credentials under untrusted authentication conditions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -480,7 +443,6 @@
             "attack_object_name": "Systemd Service",
             "capability_group": "8",
             "comments": "Restricting administrative access to system-wide service configurations can prevent adversaries from establishing persistence through malicious systemd services.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -492,7 +454,6 @@
             "attack_object_name": "Windows Service",
             "capability_group": "8",
             "comments": "Unauthorized service installation and modification can be prevented by restricting Windows service management privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -504,7 +465,6 @@
             "attack_object_name": "Create or Modify System Process",
             "capability_group": "8",
             "comments": "Least privilege can prevent adversaries from manipulating protected system processes to establish persistence or execute code with elevated permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -516,7 +476,6 @@
             "attack_object_name": "Service Execution",
             "capability_group": "8",
             "comments": "Restricting service management permissions can prevent adversaries from executing malicious payloads through unauthorized service creation or modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -528,7 +487,6 @@
             "attack_object_name": "SMB/Windows Admin Shares",
             "capability_group": "8",
             "comments": "Limiting local administrator membership can prevent adversaries from abusing administrative shares for lateral movement.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -540,7 +498,6 @@
             "attack_object_name": "Remote Services",
             "capability_group": "8",
             "comments": "Restricting administrative access to remote systems can limit lateral movement through compromised privileged identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -552,7 +509,6 @@
             "attack_object_name": "Linux and Mac Permissions",
             "capability_group": "8",
             "comments": "Enforcing least privilege can restrict unauthorized ownership and permission changes to protected Unix-based filesystem resources.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -564,7 +520,6 @@
             "attack_object_name": "Windows Permissions",
             "capability_group": "8",
             "comments": "Limiting administrative and ownership-related privileges can prevent unauthorized changes to Windows filesystem permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -576,7 +531,6 @@
             "attack_object_name": "File and Directory Permissions Modification",
             "capability_group": "8",
             "comments": "Restricting ownership and permission management capabilities can prevent adversaries from altering access permissions on protected resources.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -588,7 +542,6 @@
             "attack_object_name": "Trust Modification",
             "capability_group": "8",
             "comments": "Unauthorized changes to identity trust relationships can be prevented by limiting the permissions required to administer them.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -600,7 +553,6 @@
             "attack_object_name": "Group Policy Modification",
             "capability_group": "8",
             "comments": "Restricting Group Policy administration can prevent unauthorized changes used to distribute malicious configurations or execute code across domain systems.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -612,7 +564,6 @@
             "attack_object_name": "Domain or Tenant Policy Modification",
             "capability_group": "8",
             "comments": "Administrative permission boundaries can prevent adversaries from altering centralized security policies to weaken protections or establish persistence.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -624,7 +575,6 @@
             "attack_object_name": "AS-REP Roasting",
             "capability_group": "8",
             "comments": "Restricting directory account modification permissions can prevent adversaries from disabling Kerberos pre-authentication to facilitate credential extraction.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -636,7 +586,6 @@
             "attack_object_name": "Kerberoasting",
             "capability_group": "8",
             "comments": "Assigning minimal permissions to service identities can limit privilege escalation resulting from compromised service account credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -648,7 +597,6 @@
             "attack_object_name": "/etc/passwd and /etc/shadow",
             "capability_group": "8",
             "comments": "Restricting elevated filesystem permissions can prevent adversaries from obtaining password hashes stored in protected Linux authentication files.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -660,7 +608,6 @@
             "attack_object_name": "Proc Filesystem",
             "capability_group": "8",
             "comments": "Limiting privileged process inspection capabilities can restrict credential extraction from Linux process memory.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -672,7 +619,6 @@
             "attack_object_name": "DCSync",
             "capability_group": "8",
             "comments": "Restricting directory replication permissions can prevent adversaries from impersonating domain controllers to retrieve credential information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -684,7 +630,6 @@
             "attack_object_name": "Cached Domain Credentials",
             "capability_group": "8",
             "comments": "Administrative privilege restrictions can prevent unauthorized extraction of cached domain authentication material.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -696,7 +641,6 @@
             "attack_object_name": "LSA Secrets",
             "capability_group": "8",
             "comments": "Limiting elevated system permissions can prevent adversaries from extracting sensitive authentication information stored within LSA secrets.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -708,7 +652,6 @@
             "attack_object_name": "NTDS",
             "capability_group": "8",
             "comments": "Restricting domain controller administrative privileges reduces opportunities for adversaries to extract Active Directory credential databases.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -720,7 +663,6 @@
             "attack_object_name": "Security Account Manager",
             "capability_group": "8",
             "comments": "Least privilege can prevent unauthorized access to protected local account credential databases.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -732,7 +674,6 @@
             "attack_object_name": "LSASS Memory",
             "capability_group": "8",
             "comments": "Access to credentials held in LSASS memory can be restricted by removing unnecessary administrative and debugging permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -744,7 +685,6 @@
             "attack_object_name": "OS Credential Dumping",
             "capability_group": "8",
             "comments": "Restricting administrative and debugging privileges can prevent unauthorized access to protected operating system credential stores.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -756,7 +696,6 @@
             "attack_object_name": "Make and Impersonate Token",
             "capability_group": "8",
             "comments": "Limiting impersonation capabilities reduces opportunities for adversaries to execute operations under another identity.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -768,7 +707,6 @@
             "attack_object_name": "Create Process with Token",
             "capability_group": "8",
             "comments": "Restricting token-related privileges can prevent adversaries from launching processes under alternative security contexts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -780,7 +718,6 @@
             "attack_object_name": "Token Impersonation/Theft",
             "capability_group": "8",
             "comments": "Access to privileged process tokens can be restricted by limiting token manipulation and process access permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -792,7 +729,6 @@
             "attack_object_name": "Access Token Manipulation",
             "capability_group": "8",
             "comments": "Restricting sensitive operating system privileges reduces opportunities for adversaries to manipulate security tokens and impersonate other identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -804,7 +740,6 @@
             "attack_object_name": "TCC Manipulation",
             "capability_group": "8",
             "comments": "Limiting administrative capabilities can restrict unauthorized modifications to macOS privacy permissions where elevated access is required.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -816,7 +751,6 @@
             "attack_object_name": "Temporary Elevated Cloud Access",
             "capability_group": "8",
             "comments": "Tightly scoped role assumption permissions and independent approval mechanisms can prevent adversaries from obtaining unauthorized temporary cloud privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -828,7 +762,6 @@
             "attack_object_name": "Sudo and Sudo Caching",
             "capability_group": "8",
             "comments": "Granular sudo permissions and fresh authentication requirements can restrict the abuse of elevated command execution.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -840,7 +773,6 @@
             "attack_object_name": "Bypass User Account Control",
             "capability_group": "8",
             "comments": "Removing unnecessary local administrator membership can prevent adversaries from leveraging UAC bypass mechanisms that depend on existing administrative privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -852,7 +784,6 @@
             "attack_object_name": "Setuid and Setgid",
             "capability_group": "8",
             "comments": "Restricting access to privileged executables and unnecessary setuid or setgid permissions reduces opportunities for unauthorized privilege escalation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -864,7 +795,6 @@
             "attack_object_name": "Abuse Elevation Control Mechanism",
             "capability_group": "8",
             "comments": "Enforcing least privilege and additional authentication for elevated operations can restrict adversaries from abusing mechanisms used to obtain higher permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -876,7 +806,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "8",
             "comments": "Limiting cloud identity provisioning permissions can prevent adversaries from creating accounts for persistent access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -888,7 +817,6 @@
             "attack_object_name": "Domain Account",
             "capability_group": "8",
             "comments": "Restricting directory administration capabilities reduces opportunities for adversaries to establish persistent access through newly created domain identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -900,7 +828,6 @@
             "attack_object_name": "Local Account",
             "capability_group": "8",
             "comments": "Unauthorized local account creation can be prevented by limiting administrative permissions on individual systems.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -912,7 +839,6 @@
             "attack_object_name": "Create Account",
             "capability_group": "8",
             "comments": "Restricting account provisioning capabilities can prevent adversaries from creating unauthorized identities for persistent access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -924,7 +850,6 @@
             "attack_object_name": "Additional Local or Domain Groups",
             "capability_group": "8",
             "comments": "Membership in administrative groups can be protected by limiting the identities permitted to modify group assignments.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -936,7 +861,6 @@
             "attack_object_name": "Additional Container Cluster Roles",
             "capability_group": "8",
             "comments": "Enforcing least privilege within container environments can prevent adversaries from assigning unauthorized cluster roles.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -948,7 +872,6 @@
             "attack_object_name": "Device Registration",
             "capability_group": "8",
             "comments": "Where device enrollment requires elevated permissions, restricting those permissions can prevent adversaries from registering rogue devices.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -960,7 +883,6 @@
             "attack_object_name": "SSH Authorized Keys",
             "capability_group": "8",
             "comments": "Restricting administrative access to other users' SSH configurations can prevent adversaries from adding unauthorized authentication keys.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -972,7 +894,6 @@
             "attack_object_name": "Additional Cloud Roles",
             "capability_group": "8",
             "comments": "Unauthorized privilege escalation can be prevented by restricting the ability to assign or modify cloud roles.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -984,7 +905,6 @@
             "attack_object_name": "Additional Email Delegate Permissions",
             "capability_group": "8",
             "comments": "Limiting mailbox delegation privileges reduces opportunities for adversaries to establish persistent access to other users' mailboxes.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -996,7 +916,6 @@
             "attack_object_name": "Additional Cloud Credentials",
             "capability_group": "8",
             "comments": "Restricting identity management permissions can prevent adversaries from attaching unauthorized credentials to existing cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1008,7 +927,6 @@
             "attack_object_name": "Account Manipulation",
             "capability_group": "8",
             "comments": "Least privilege can restrict an adversary's ability to modify existing accounts, credentials, and associated permissions to establish persistence or elevate privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1020,7 +938,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "8",
             "comments": "Temporary role assignments and stronger authentication can limit the abuse of compromised cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1032,7 +949,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "8",
             "comments": "Restricting local administrator permissions can prevent adversaries from performing elevated operations through compromised local accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1044,7 +960,6 @@
             "attack_object_name": "Domain Accounts",
             "capability_group": "8",
             "comments": "Limiting domain administrator privileges reduces the ability of adversaries to compromise additional systems using stolen domain credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1056,7 +971,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "8",
             "comments": "Disabling or restricting built-in administrative accounts reduces opportunities for adversaries to abuse default identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1068,7 +982,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "8",
             "comments": "Least privilege and just-in-time access can limit the administrative capabilities available to adversaries using compromised credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1080,7 +993,6 @@
             "attack_object_name": "Evil Twin",
             "capability_group": "8",
             "comments": "Connections to fraudulent wireless access points can be prevented by requiring authentication against trusted network infrastructure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1092,7 +1004,6 @@
             "attack_object_name": "Adversary-in-the-Middle",
             "capability_group": "8",
             "comments": "The use of authenticated communication protocols can prevent adversaries from impersonating trusted network participants to intercept or manipulate traffic.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1104,7 +1015,6 @@
             "attack_object_name": "Network Sniffing",
             "capability_group": "8",
             "comments": "Encrypted network communications can render intercepted sensitive information unreadable to adversaries.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1116,7 +1026,6 @@
             "attack_object_name": "Remote Access Tools",
             "capability_group": "8",
             "comments": "This technique may be mitigated by preventing the installation of unauthorized remote access software used for command and control.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1128,7 +1037,6 @@
             "attack_object_name": "Browser Extensions",
             "capability_group": "8",
             "comments": "Controlling which browser extensions can be installed reduces opportunities for adversaries to introduce malicious extensions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1140,7 +1048,6 @@
             "attack_object_name": "Local Account",
             "capability_group": "8",
             "comments": "Unauthorized local account creation can be prevented by restricting the privileges required to create new accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1152,7 +1059,6 @@
             "attack_object_name": "Account Manipulation",
             "capability_group": "8",
             "comments": "Administrative privilege restrictions can limit an adversary's ability to modify existing accounts or associated permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1164,7 +1070,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "8",
             "comments": "Requiring trusted devices for authentication can prevent compromised credentials from being used on unauthorized systems.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1176,7 +1081,6 @@
             "attack_object_name": "Password Spraying",
             "capability_group": "8",
             "comments": "Authentication throttling across multiple accounts can restrict adversaries from testing commonly used passwords at scale.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1188,7 +1092,6 @@
             "attack_object_name": "Password Guessing",
             "capability_group": "8",
             "comments": "Repeated password guessing can be disrupted by limiting unsuccessful authentication attempts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1200,7 +1103,6 @@
             "attack_object_name": "Brute Force",
             "capability_group": "8",
             "comments": "Authentication mechanisms such as account lockout and rate limiting can restrict repeated attempts to compromise credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1212,7 +1114,6 @@
             "attack_object_name": "Data from Local System",
             "capability_group": "8",
             "comments": "Enforcing authorization boundaries and isolating sensitive data limits the information an adversary can collect from a compromised system.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1224,7 +1125,6 @@
             "attack_object_name": "Remote Services",
             "capability_group": "8",
             "comments": "Lateral movement through remote services can be restricted by limiting service accessibility to authorized connections.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1236,7 +1136,6 @@
             "attack_object_name": "Network Service Discovery",
             "capability_group": "8",
             "comments": "Host-based firewalls can limit the visibility of network services that adversaries attempt to enumerate.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1248,7 +1147,6 @@
             "attack_object_name": "External Remote Services",
             "capability_group": "8",
             "comments": "Unauthorized access through externally accessible services may be prevented through network filtering and authentication requirements.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1260,7 +1158,6 @@
             "attack_object_name": "Installer Packages",
             "capability_group": "8",
             "comments": "Limiting package installation to authorized users and trusted software can prevent execution through malicious installer packages.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1272,7 +1169,6 @@
             "attack_object_name": "Malicious File",
             "capability_group": "8",
             "comments": "Endpoint malware prevention mechanisms can block malicious payloads when users attempt to open or execute compromised files.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1284,7 +1180,6 @@
             "attack_object_name": "Exploitation of Remote Services",
             "capability_group": "8",
             "comments": "Exposure to this technique can be reduced by patching vulnerable services and limiting their network accessibility.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1296,7 +1191,6 @@
             "attack_object_name": "Exploitation for Credential Access",
             "capability_group": "8",
             "comments": "Vulnerability remediation can prevent the exploitation of software weaknesses that expose authentication credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1308,7 +1202,6 @@
             "attack_object_name": "Exploitation for Stealth",
             "capability_group": "8",
             "comments": "Applying security patches addresses vulnerabilities that adversaries could exploit to circumvent existing security mechanisms.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1320,7 +1213,6 @@
             "attack_object_name": "Exploitation for Privilege Escalation",
             "capability_group": "8",
             "comments": "Adversaries may be prevented from obtaining elevated privileges through the remediation of known software vulnerabilities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1332,7 +1224,6 @@
             "attack_object_name": "Exploitation for Client Execution",
             "capability_group": "8",
             "comments": "Regular patching of client applications reduces the opportunity for adversaries to exploit known vulnerabilities for code execution.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1344,7 +1235,6 @@
             "attack_object_name": "Data from Removable Media",
             "capability_group": "8",
             "comments": "Preventing systems from accessing unauthorized removable media limits opportunities for adversaries to collect information from these devices.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1356,7 +1246,6 @@
             "attack_object_name": "Exfiltration over USB",
             "capability_group": "8",
             "comments": "USB device restrictions can prevent adversaries from transferring collected information to external drives.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1368,7 +1257,6 @@
             "attack_object_name": "Exfiltration Over Physical Medium",
             "capability_group": "8",
             "comments": "This technique may be mitigated by restricting the transfer of sensitive information to external storage devices.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1380,7 +1268,6 @@
             "attack_object_name": "Replication Through Removable Media",
             "capability_group": "8",
             "comments": "Limiting the use of portable storage reduces opportunities for malware to propagate between systems.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1392,7 +1279,6 @@
             "attack_object_name": "Hardware Additions",
             "capability_group": "8",
             "comments": "Unauthorized hardware additions can be prevented by restricting peripheral connections to trusted devices.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1404,7 +1290,6 @@
             "attack_object_name": "Credentials In Files",
             "capability_group": "5",
             "comments": "Restricting file shares to specific directories with access only to necessary users can prevent adversaries from obtaining insecurely stored credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1416,7 +1301,6 @@
             "attack_object_name": "Unsecured Credentials",
             "capability_group": "5",
             "comments": "Restricting file shares to specific directories with access only to necessary users can prevent adversaries from obtaining insecurely stored credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1428,7 +1312,6 @@
             "attack_object_name": "Taint Shared Content",
             "capability_group": "5",
             "comments": "Restricting write access to shared information can prevent unauthorized modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1440,7 +1323,6 @@
             "attack_object_name": "Runtime Data Manipulation",
             "capability_group": "5",
             "comments": "Acceptable use restrictions can prevent critical business and system processes from being replaced, overwritten, or reconfigured.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1452,7 +1334,6 @@
             "attack_object_name": "Exfiltration over USB",
             "capability_group": "5",
             "comments": "Acceptable use rules can help mitigate exfiltration over physical media through restricting unauthorized copying and transfer of sensitive information via USB.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1464,7 +1345,6 @@
             "attack_object_name": "Stored Data Manipulation",
             "capability_group": "5",
             "comments": "Access restrictions can protect stored information against unauthorized modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1476,7 +1356,6 @@
             "attack_object_name": "Data Manipulation",
             "capability_group": "5",
             "comments": "Acceptable use implementations can protect information and systems against unauthorized modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1488,7 +1367,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "5",
             "comments": "Access control on cloud storage systems can prevent unauthorized access to and collection of information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1500,7 +1378,6 @@
             "attack_object_name": "Private Keys",
             "capability_group": "5",
             "comments": "Ensuring permissions are properly set on folders containing sensitive private keys can prevent unintended access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1512,7 +1389,6 @@
             "attack_object_name": "Domain Account",
             "capability_group": "5",
             "comments": "Identity management can help prevent unauthorized domain account creation through managing and restricting domain account provisioning.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1524,7 +1400,6 @@
             "attack_object_name": "Local Account",
             "capability_group": "5",
             "comments": "Identity management can help prevent unauthorized local account creation through managing and restricting local account provisioning.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1536,7 +1411,6 @@
             "attack_object_name": "Create Account",
             "capability_group": "5",
             "comments": "Identity management can help prevent unauthorized account creation through managing and restricting account provisioning.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1548,7 +1422,6 @@
             "attack_object_name": "Account Discovery",
             "capability_group": "5",
             "comments": "Identity management can help mitigate account discovery through managing the creation, modification, use, and associated permissions of user accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1560,7 +1433,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "5",
             "comments": "Identity management can help mitigate the abuse of cloud accounts through removing inactive or unnecessary cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1572,7 +1444,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "5",
             "comments": "Identity management can help mitigate the abuse of default accounts through disabling or removing unnecessary default accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1584,7 +1455,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "5",
             "comments": "Identity management can help mitigate the abuse of valid accounts through disabling or removing unnecessary accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1596,7 +1466,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "5",
             "comments": "Identity management can help prevent unauthorized cloud account creation through managing and restricting cloud account provisioning.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1608,7 +1477,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "5",
             "comments": "Identity management can help mitigate the abuse of local accounts through disabling or removing unnecessary local accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1620,7 +1488,6 @@
             "attack_object_name": "Runtime Data Manipulation",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized replacement or reconfiguration of critical processes through limiting modification permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1632,7 +1499,6 @@
             "attack_object_name": "Stored Data Manipulation",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized modification of stored data through limiting write permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1644,7 +1510,6 @@
             "attack_object_name": "Data Manipulation",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized data manipulation through applying least privilege to important information resources.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1656,7 +1521,6 @@
             "attack_object_name": "Bypass User Account Control",
             "capability_group": "5",
             "comments": "Access rights can help mitigate UAC bypass through removing unnecessary members from local administrator groups.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1668,7 +1532,6 @@
             "attack_object_name": "Sudo and Sudo Caching",
             "capability_group": "5",
             "comments": "Access rights can help mitigate unauthorized privilege elevation through limiting commands permitted by sudoers configurations.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1680,7 +1543,6 @@
             "attack_object_name": "Temporary Elevated Cloud Access",
             "capability_group": "5",
             "comments": "Access rights can help mitigate unauthorized privilege elevation through limiting cloud role assumption permissions and requiring approval for temporary elevation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1692,7 +1554,6 @@
             "attack_object_name": "TCC Manipulation",
             "capability_group": "5",
             "comments": "Access control can be used to restrict administrative privileges and Full Disk Access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1704,7 +1565,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized cloud data collection through restricting storage access permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1716,7 +1576,6 @@
             "attack_object_name": "Abuse Elevation Control Mechanism",
             "capability_group": "5",
             "comments": "Access rights can help mitigate privilege escalation through limiting administrative and user account privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1728,7 +1587,6 @@
             "attack_object_name": "Windows Permissions",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized Windows permission changes through restricting ACL modification privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1740,7 +1598,6 @@
             "attack_object_name": "File and Directory Permissions Modification",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized permission changes through limiting privileges to modify file and directory ACLs.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1752,7 +1609,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized cloud account creation through limiting IAM provisioning permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1764,7 +1620,6 @@
             "attack_object_name": "Domain Account",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized domain account creation through limiting domain account management privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1776,7 +1631,6 @@
             "attack_object_name": "Local Account",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized local account creation through limiting local administrative privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1788,7 +1642,6 @@
             "attack_object_name": "Create Account",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized account creation through limiting account provisioning privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1800,7 +1653,6 @@
             "attack_object_name": "Make and Impersonate Token",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized token creation and impersonation through limiting token creation privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1812,7 +1664,6 @@
             "attack_object_name": "Create Process with Token",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized process creation through limiting process-level token assignment privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1824,7 +1675,6 @@
             "attack_object_name": "Token Impersonation/Theft",
             "capability_group": "5",
             "comments": "Access rights can help mitigate token impersonation through limiting administrative and token creation privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1836,7 +1686,6 @@
             "attack_object_name": "Access Token Manipulation",
             "capability_group": "5",
             "comments": "Access rights can help mitigate access token manipulation through limiting administrative and token creation privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1848,7 +1697,6 @@
             "attack_object_name": "Linux and Mac Permissions",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized Linux and macOS permission changes through restricting file ownership and permission management privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1860,7 +1708,6 @@
             "attack_object_name": "Additional Cloud Credentials",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized credential additions through limiting permissions to assign cloud access keys.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1872,7 +1719,6 @@
             "attack_object_name": "Additional Email Delegate Permissions",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized mailbox delegation through limiting administrative permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1884,7 +1730,6 @@
             "attack_object_name": "Additional Cloud Roles",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized privilege assignments through restricting permissions to modify accounts or account policies.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1896,7 +1741,6 @@
             "attack_object_name": "SSH Authorized Keys",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized SSH key additions through limiting permissions to modify authorized keys files and instance configurations.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1908,7 +1752,6 @@
             "attack_object_name": "Additional Container Cluster Roles",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized privilege assignments through limiting permissions to modify container cluster roles.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1920,7 +1763,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "5",
             "comments": "Access rights can help mitigate account enumeration through limiting permissions to discover cloud accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1932,7 +1774,6 @@
             "attack_object_name": "Account Discovery",
             "capability_group": "5",
             "comments": "Access rights can help mitigate account enumeration through limiting permissions to discover accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1944,7 +1785,6 @@
             "attack_object_name": "Account Manipulation",
             "capability_group": "5",
             "comments": "Access rights can help prevent unauthorized account modifications through limiting account and policy management permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1956,7 +1796,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "5",
             "comments": "Access rights can help mitigate the abuse of default accounts through removal of unnecessary permissions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1968,7 +1807,6 @@
             "attack_object_name": "Domain Accounts",
             "capability_group": "5",
             "comments": "Access rights can help mitigate the abuse of compromised domain accounts through limiting domain administrative privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1980,7 +1818,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "5",
             "comments": "Access rights can help mitigate the abuse of local accounts through limiting local administrative privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -1992,7 +1829,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "5",
             "comments": "Access rights can help mitigate the abuse of cloud accounts through periodic permission level reviews.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2004,7 +1840,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "5",
             "comments": "Access rights can help mitigate the abuse of valid accounts through regular reviews and removal of excessive privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2016,7 +1851,6 @@
             "attack_object_name": "Runtime Data Manipulation",
             "capability_group": "5",
             "comments": "Access control can be used to restrict access to critical application and system processes.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2028,7 +1862,6 @@
             "attack_object_name": "Stored Data Manipulation",
             "capability_group": "5",
             "comments": "Access control can be used to restrict write access to stored information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2040,7 +1873,6 @@
             "attack_object_name": "Data Manipulation",
             "capability_group": "5",
             "comments": "Enforce access restrictions against unauthorized data modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2052,7 +1884,6 @@
             "attack_object_name": "Bypass User Account Control",
             "capability_group": "5",
             "comments": "Access control can be used to restrict local administrative privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2064,7 +1895,6 @@
             "attack_object_name": "Sudo and Sudo Caching",
             "capability_group": "5",
             "comments": "Access control can be used to restrict commands executable through sudo.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2076,7 +1906,6 @@
             "attack_object_name": "Temporary Elevated Cloud Access",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to assume elevated cloud roles.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2088,7 +1917,6 @@
             "attack_object_name": "TCC Manipulation",
             "capability_group": "5",
             "comments": "Access control can be used to restrict administrative privileges and Full Disk Access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2100,7 +1928,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "5",
             "comments": "Enforce access control lists on cloud storage systems and objects.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2112,7 +1939,6 @@
             "attack_object_name": "Windows Permissions",
             "capability_group": "5",
             "comments": "Access control can be used to restrict Windows file and directory permission modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2124,7 +1950,6 @@
             "attack_object_name": "File and Directory Permissions Modification",
             "capability_group": "5",
             "comments": "Access control can be used to restrict access control list modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2136,7 +1961,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "5",
             "comments": "Access control can be used to restrict cloud account creation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2148,7 +1972,6 @@
             "attack_object_name": "Domain Account",
             "capability_group": "5",
             "comments": "Access control can be used to restrict domain account creation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2160,7 +1983,6 @@
             "attack_object_name": "Local Account",
             "capability_group": "5",
             "comments": "Access control can be used to restrict local account creation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2172,7 +1994,6 @@
             "attack_object_name": "Create Account",
             "capability_group": "5",
             "comments": "Access control can be used to restrict account creation to authorized entities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2184,7 +2005,6 @@
             "attack_object_name": "Make and Impersonate Token",
             "capability_group": "5",
             "comments": "Access control can be used to restrict privileges required to create and impersonate tokens.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2196,7 +2016,6 @@
             "attack_object_name": "Create Process with Token",
             "capability_group": "5",
             "comments": "Access control can  be used to restrict privileges required to assign process-level access tokens.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2208,7 +2027,6 @@
             "attack_object_name": "Token Impersonation/Theft",
             "capability_group": "5",
             "comments": "Access control can  be used to restrict privileges required to impersonate access tokens.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2220,7 +2038,6 @@
             "attack_object_name": "Access Token Manipulation",
             "capability_group": "5",
             "comments": "Access control can  be used to restrict privileges required to manipulate access tokens.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2232,7 +2049,6 @@
             "attack_object_name": "Linux and Mac Permissions",
             "capability_group": "5",
             "comments": "Access control can be used to restrict Linux and macOS file permission modification.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2244,7 +2060,6 @@
             "attack_object_name": "Additional Cloud Credentials",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to add cloud credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2256,7 +2071,6 @@
             "attack_object_name": "Additional Email Delegate Permissions",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to modify mailbox delegation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2268,7 +2082,6 @@
             "attack_object_name": "Additional Cloud Roles",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to modify cloud roles.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2280,7 +2093,6 @@
             "attack_object_name": "SSH Authorized Keys",
             "capability_group": "5",
             "comments": "Access control can be used to restrict write access to SSH authorized key files.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2292,7 +2104,6 @@
             "attack_object_name": "Additional Container Cluster Roles",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to modify cluster roles.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2304,7 +2115,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to enumerate cloud accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2316,7 +2126,6 @@
             "attack_object_name": "Account Discovery",
             "capability_group": "5",
             "comments": "Access control can be used to restrict permissions to enumerate accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2328,7 +2137,6 @@
             "attack_object_name": "Account Manipulation",
             "capability_group": "5",
             "comments": "Access control can be used to restrict account permissions and enforce restrictions on account modifications.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2340,7 +2148,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "5",
             "comments": "Implementing access control on default accounts can limit unauthorized use.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2352,7 +2159,6 @@
             "attack_object_name": "Domain Accounts",
             "capability_group": "5",
             "comments": "Implementing access control can restrict access using compromised domain credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2364,7 +2170,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "5",
             "comments": "Implementing access control can limit unauthorized use of local credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2376,7 +2181,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "5",
             "comments": "Implementing access control can restrict access to resources using compromised cloud credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2388,7 +2192,6 @@
             "attack_object_name": "Domain Accounts",
             "capability_group": "5",
             "comments": "Identity management can help mitigate the abuse of domain accounts through timely removal of inactive domain accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2400,7 +2203,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "5",
             "comments": "Implementing access control can reduce the effectiveness of obtaining compromised credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2412,7 +2214,6 @@
             "attack_object_name": "Abuse Elevation Control Mechanism",
             "capability_group": "5",
             "comments": "Access control can help prevent adversaries from circumventing mechanisms designed to control privilege elevation.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2423,7 +2224,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2434,7 +2234,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2445,7 +2244,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2456,7 +2254,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2467,7 +2264,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2478,7 +2274,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2489,7 +2284,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2501,7 +2295,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2513,7 +2306,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2525,7 +2317,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2537,7 +2328,6 @@
             "attack_object_name": "Trusted Relationship",
             "capability_group": "5",
             "comments": "Limiting supplier identities to approved systems and separating supplier network paths reduce the access an attacker can gain through a compromised trusted partner.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2549,7 +2339,6 @@
             "attack_object_name": "External Remote Services",
             "capability_group": "5",
             "comments": "Supplier remote access can be restricted to managed gateways, approved sources, and restricted protected accounts. These enforced limits reduce unauthorized use of externally reachable support services.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2561,7 +2350,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "5",
             "comments": "Lifecycle management of third-party supplier cloud accounts and delegated roles can be scoped to restrictive permissions. This limits misuse of compromised supplier-associated cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2573,7 +2361,6 @@
             "attack_object_name": "Software Deployment Tools",
             "capability_group": "5",
             "comments": "Maintaining vendor accounts to restricted deployment permissions and removal of unused vendor access may constrain abuse of third-party deployment tools within the enterprise environment. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2585,7 +2372,6 @@
             "attack_object_name": "Supply Chain Compromise",
             "capability_group": "5",
             "comments": "Software and hardware supply chain integrity checks may reduce exposure to compromised software or hardware components entering through the supply chain.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2597,7 +2383,6 @@
             "attack_object_name": "Compromise Software Dependencies and Development Tools",
             "capability_group": "5",
             "comments": "Vetting software dependencies and development-tool suppliers, then restricting builds to approved package sources and pinned dependencies, reduces installation of compromised upstream components.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2609,7 +2394,6 @@
             "attack_object_name": "Compromise Software Supply Chain",
             "capability_group": "5",
             "comments": "Vetting assurance processes can require verification of signed releases and authenticated update sources before application deployment. This helps block substituted or tampered vendor software.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2621,7 +2405,6 @@
             "attack_object_name": "Compromise Hardware Supply Chain",
             "capability_group": "5",
             "comments": "Implementing supplier risk reviews that require verified device provenance and enforce hardware-rooted secure boot can reduce the chance that altered firmware or hardware is accepted and used. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2633,7 +2416,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "5",
             "comments": "Lifecycle management of third-party supplier cloud accounts and delegated roles can be scoped to restrictive permissions. This limits misuse of compromised supplier-associated cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2645,7 +2427,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2657,7 +2438,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2669,7 +2449,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2681,7 +2460,6 @@
             "attack_object_name": "Trusted Relationship",
             "capability_group": "5",
             "comments": "Supplier agreements and technical verification can specify and bind parties to least-privilege delegated accounts and  restricted network access. Where those requirements are technically enforced, they narrow the trusted access path attackers could abuse.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2693,7 +2471,6 @@
             "attack_object_name": "External Remote Services",
             "capability_group": "5",
             "comments": "Technical requirements for supplier remote support can mandate managed access gateways and account  access. The relationship mitigates remote-service abuse only when those access controls are implemented.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2705,7 +2482,6 @@
             "attack_object_name": "Software Deployment Tools",
             "capability_group": "5",
             "comments": "Technically enforced supplier agreements covering managed deployment services can require dedicated administrator identities, restricted deployment rights, and tools. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2717,7 +2493,6 @@
             "attack_object_name": "Supply Chain Compromise",
             "capability_group": "5",
             "comments": "Technically enforced supplier agreements can require verifiable software provenance, release integrity, and hardware assurance for delivered ICT products. These safeguards reduce acceptance of compromised products only when the agreed checks are performed.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2729,7 +2504,6 @@
             "attack_object_name": "Compromise Software Dependencies and Development Tools",
             "capability_group": "5",
             "comments": "Technically enforced supplier agreements can require approved dependency sources, locked package versions, and evidence of build-component verification. These requirements help prevent compromised dependencies from entering builds when actually enforced.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2741,7 +2515,6 @@
             "attack_object_name": "Compromise Software Supply Chain",
             "capability_group": "5",
             "comments": "Technically enforced supplier agreements  can require cryptographically verified packages and trusted software-update distribution. Checking those deliverables before installation reduces the risk of consuming tampered vendor applications.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2753,7 +2526,6 @@
             "attack_object_name": "Compromise Hardware Supply Chain",
             "capability_group": "5",
             "comments": "Technically enforced supplier agreements for procurement terms can require signed firmware, device provenance, and supported secure-boot verification for supplied equipment. Acceptance testing and enforcement of those requirements help mitigate hardware supply-chain compromise.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2765,7 +2537,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2777,7 +2548,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2789,7 +2559,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "5",
             "comments": "Account restrictions or multifactor authentication for supplier users.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2801,7 +2570,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "5",
             "comments": "Lifecycle management of third-party supplier cloud accounts and delegated roles can be scoped to restrictive permissions. This limits misuse of compromised supplier-associated cloud identities.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2813,7 +2581,6 @@
             "attack_object_name": "Supply Chain Compromise",
             "capability_group": "5",
             "comments": "Safeguards such as supplier provenance checks, approved component sources, signed releases, and verified firmware help prevent compromised hardware or software from entering deployment paths.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2825,7 +2592,6 @@
             "attack_object_name": "Compromise Software Dependencies and Development Tools",
             "capability_group": "5",
             "comments": "Approved internal package repositories, locked dependency versions, and reviewed third-party build actions reduce the chance that compromised upstream libraries or development tools are consumed by a build.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2837,7 +2603,6 @@
             "attack_object_name": "Compromise Software Supply Chain",
             "capability_group": "5",
             "comments": "Validating supplier release signatures, artifacts, and update endpoints before deployment can reject substituted or altered application packages delivered through a compromised software channel.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2849,7 +2614,6 @@
             "attack_object_name": "Compromise Hardware Supply Chain",
             "capability_group": "5",
             "comments": "Hardware sourcing checks combined with device integrity attestation or secure-boot verification may help identify or block some tampered firmware in delivered ICT equipment. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2861,7 +2625,6 @@
             "attack_object_name": "Malicious Library",
             "capability_group": "5",
             "comments": "Restricting developers and build systems to vetted internal package repositories can prevent installation of unapproved malicious libraries. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2873,7 +2636,6 @@
             "attack_object_name": "Poisoned Pipeline Execution",
             "capability_group": "5",
             "comments": "Hardening externally sourced CI/CD actions, restricted repository write access, and isolated jobs without unnecessary secrets reduces opportunities for poisoned pipeline code to execute with sensitive privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2885,7 +2647,6 @@
             "attack_object_name": "Implant Internal Image",
             "capability_group": "5",
             "comments": "Requiring signed third-party container or cloud images and enforcing image admission or registry write restrictions can prevent a tampered image from being accepted for deployment. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2897,7 +2658,6 @@
             "attack_object_name": "Modify System Image",
             "capability_group": "5",
             "comments": "Requiring supported signed firmware images and enforced secure or trusted boot on supplied network devices helps reject unauthorized system-image changes. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2909,7 +2669,6 @@
             "attack_object_name": "Patch System Image",
             "capability_group": "5",
             "comments": "Cryptographic verification of network-device firmware at boot can block execution of a patched system image when the supplier-supported integrity feature is enabled.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2921,7 +2680,6 @@
             "attack_object_name": "Downgrade System Image",
             "capability_group": "5",
             "comments": "Supplier-supported image integrity checks combined with enforced approved-version or anti-rollback restrictions can prevent loading an older weakened network-device image. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2933,7 +2691,6 @@
             "attack_object_name": "Software Deployment Tools",
             "capability_group": "5",
             "comments": "Restricting third party administrator/service principal accounts and software push permissions can prevent those tools from being used to deploy unauthorized code at scale.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2945,7 +2702,6 @@
             "attack_object_name": "Exfiltration Over Physical Medium",
             "capability_group": "7",
             "comments": "This technique may be mitigated by limiting physical media exfiltration where classification based handling rules require approval to use, transport, or remove portable storage containing sensitive information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2957,7 +2713,6 @@
             "attack_object_name": "Exfiltration over USB",
             "capability_group": "7",
             "comments": "Physical media exfiltration can be mitigated where classification based handling rules require approval to use, transport, or remove portable storage containing sensitive information.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2969,7 +2724,6 @@
             "attack_object_name": "Replication Through Removable Media",
             "capability_group": "7",
             "comments": "This technique may be mitigated by implementing requirements that restrict or require authorization for removable storage moving between systems, which can reduce opportunities for malware propagation through removable media.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2981,7 +2735,6 @@
             "attack_object_name": "Communication Through Removable Media",
             "capability_group": "7",
             "comments": "This technique may be mitigated by implementing requirements that prohibit the movement of removable storage between disconnected and connected environments.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -2993,7 +2746,6 @@
             "attack_object_name": "Stored Data Manipulation",
             "capability_group": "5",
             "comments": "Enforcing authorized write access or tamper resistant storage may limit unauthorized alteration of retained records targeted by this technique. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3005,7 +2757,6 @@
             "attack_object_name": "Data Destruction",
             "capability_group": "5",
             "comments": "Mitigations that preserve and protect backup copies may reduce the ability of T1485 to permanently eliminate required records.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3017,7 +2768,6 @@
             "attack_object_name": "Data Encrypted for Impact",
             "capability_group": "5",
             "comments": "Technical safeguards that can retain backup copies outside an attacker's controlled encryption paths, may reduce the loss of records from ransomware encryption.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3029,7 +2779,6 @@
             "attack_object_name": "Clear Windows Event Logs",
             "capability_group": "5",
             "comments": "If Windows event logs are designated as protected records, then technical mitigations limiting deletion or alteration of retained log files can constrain the clearing of windows event logs by attackers. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3041,7 +2790,6 @@
             "attack_object_name": "Clear Linux or Mac System Logs",
             "capability_group": "5",
             "comments": "If Linux or Mac System logs are designated as protected records, then technical mitigations limiting deletion or alteration of retained log files can constrain the clearing of these logs by attackers. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3053,7 +2801,6 @@
             "attack_object_name": "Lifecycle-Triggered Deletion",
             "capability_group": "5",
             "comments": "Technical safeguards that create recoverable/backup copies of protected records outside any affected cloud-storage lifecycle rules, may reduce the lasting loss caused by this technique. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3065,7 +2812,6 @@
             "attack_object_name": "Clear Mailbox Data",
             "capability_group": "5",
             "comments": "Where corporate mailbox content is retained as protected records in independent archives or retention-protected storage, this may preserve those records despite attacker clearing mailbox data. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3077,7 +2823,6 @@
             "attack_object_name": "Clear Command History",
             "capability_group": "5",
             "comments": "Where command history is retained and protected against alteration in storage, then this control may limit permanent loss of that evidence following an attacker clearing system command history. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3089,7 +2834,6 @@
             "attack_object_name": "OS Credential Dumping",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3101,7 +2845,6 @@
             "attack_object_name": "NTDS",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3113,7 +2856,6 @@
             "attack_object_name": "Data from Local System",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3125,7 +2867,6 @@
             "attack_object_name": "Traffic Duplication",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure. DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3137,7 +2878,6 @@
             "attack_object_name": "Data from Removable Media",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3149,7 +2889,6 @@
             "attack_object_name": "Network Sniffing",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3161,7 +2900,6 @@
             "attack_object_name": "Exfiltration Over C2 Channel",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3173,7 +2911,6 @@
             "attack_object_name": "Exfiltration Over Alternative Protocol",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3185,7 +2922,6 @@
             "attack_object_name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3197,7 +2933,6 @@
             "attack_object_name": "Exfiltration Over Unencrypted Non-C2 Protocol",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3209,7 +2944,6 @@
             "attack_object_name": "Exfiltration Over Physical Medium",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3221,7 +2955,6 @@
             "attack_object_name": "Exfiltration over USB",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3233,7 +2966,6 @@
             "attack_object_name": "Indicator Removal",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3245,7 +2977,6 @@
             "attack_object_name": "Email Collection",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3257,7 +2988,6 @@
             "attack_object_name": "Local Email Collection",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3269,7 +2999,6 @@
             "attack_object_name": "Remote Email Collection",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3281,7 +3010,6 @@
             "attack_object_name": "Email Forwarding Rule",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3293,7 +3021,6 @@
             "attack_object_name": "Automated Collection",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3305,7 +3032,6 @@
             "attack_object_name": "Data from Information Repositories",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3317,7 +3043,6 @@
             "attack_object_name": "Databases",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3329,7 +3054,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3341,7 +3065,6 @@
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3353,7 +3076,6 @@
             "attack_object_name": "Unsecured Credentials",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3365,7 +3087,6 @@
             "attack_object_name": "Adversary-in-the-Middle",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3377,7 +3098,6 @@
             "attack_object_name": "Data Manipulation",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3389,7 +3109,6 @@
             "attack_object_name": "Stored Data Manipulation",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3401,7 +3120,6 @@
             "attack_object_name": "Transmitted Data Manipulation",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3413,7 +3131,6 @@
             "attack_object_name": "Exfiltration Over Web Service",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3425,7 +3142,6 @@
             "attack_object_name": "Exfiltration to Cloud Storage",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3437,7 +3153,6 @@
             "attack_object_name": "Exfiltration Over Webhook",
             "capability_group": "5",
             "comments": "DLP to protect PII from exfiltration.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3449,7 +3164,6 @@
             "attack_object_name": "Data from Configuration Repository",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3461,7 +3175,6 @@
             "attack_object_name": "Steal or Forge Authentication Certificates",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3473,7 +3186,6 @@
             "attack_object_name": "Wi-Fi Networks",
             "capability_group": "5",
             "comments": "Encryption to protect PII from unauthorized disclosure.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3485,7 +3197,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "5",
             "comments": "Privacy and PII obligations may require access restrictions or encryption of data being collected from cloud storage objects. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3497,7 +3208,6 @@
             "attack_object_name": "Databases",
             "capability_group": "5",
             "comments": "Privacy and PII obligations may require access restrictions or encryption of data being stored and collected from certicertaina databases ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3509,7 +3219,6 @@
             "attack_object_name": "Exfiltration Over Alternative Protocol",
             "capability_group": "5",
             "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3521,7 +3230,6 @@
             "attack_object_name": "Exfiltration Over Web Service",
             "capability_group": "5",
             "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3533,7 +3241,6 @@
             "attack_object_name": "Exfiltration to Cloud Storage",
             "capability_group": "5",
             "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3545,7 +3252,6 @@
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "5",
             "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized transfer attempts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3557,7 +3263,6 @@
             "attack_object_name": "Data Destruction",
             "capability_group": "5",
             "comments": "If ICT readiness for business continuity requires the possession of tested copies of critical data, they can reduce the lasting availability impact of data destruction by restoring information after destructive deletion or overwrite. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3569,7 +3274,6 @@
             "attack_object_name": "Lifecycle-Triggered Deletion",
             "capability_group": "5",
             "comments": "Cloud ICT continuity measures can preserve tested recovery copies outside the affected storage lifecycle policy or account, they can limit lasting disruption from lifecycle triggered deletion. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3581,7 +3285,6 @@
             "attack_object_name": "Data Encrypted for Impact",
             "capability_group": "5",
             "comments": "ICT continuity measures retain recoverable data copies outside the ransomware-controlled environment, they can reduce the sustained unavailability caused by ransomware encryption.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3593,7 +3296,6 @@
             "attack_object_name": "Inhibit System Recovery",
             "capability_group": "5",
             "comments": "If ICT readiness includes tested recovery paths and backups protected from the same administrative or system compromise, it can preserve restoration options despite attacker's attempts to disable local recovery. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3605,7 +3307,6 @@
             "attack_object_name": "Disk Wipe",
             "capability_group": "5",
             "comments": "If business continuity measures include protected system images, configuration recovery and tested restoration procedures, they can reduce lasting ICT service disruption following disk wiping. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3617,7 +3318,6 @@
             "attack_object_name": "Disk Content Wipe",
             "capability_group": "5",
             "comments": "If business continuity measures include protected system images, configuration recovery and tested restoration procedures, they can reduce lasting ICT service disruption following disk content wiping. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3629,7 +3329,6 @@
             "attack_object_name": "Disk Structure Wipe",
             "capability_group": "5",
             "comments": "When business ICT continuity procedures are tested for bare-metal or equivalent system recovery using protected images and configurations, they can restore availability after disk structure wipe corrupts boot or partition structures.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3641,7 +3340,6 @@
             "attack_object_name": "Network Denial of Service",
             "capability_group": "5",
             "comments": "When business ICT continuity procedures are tested for critical services during a network denial of service events, such as alternate connectivity, continuity response and service restoration, it can reduce disruption caused by Network DoS.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3653,7 +3351,6 @@
             "attack_object_name": "Endpoint Denial of Service",
             "capability_group": "5",
             "comments": "When business ICT continuity procedures are tested for critical services during a endpoint denial of service events, such as alternate connectivity, continuity response and service restoration, it can reduce disruption caused by endpoint DoS.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3665,7 +3362,6 @@
             "attack_object_name": "Service Stop",
             "capability_group": "5",
             "comments": "Where business ICT continuity arrangements include tested service restart, alternate service operation or restoration procedures for business critical systems, they can limit the duration of unavailability following service stop.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3677,7 +3373,6 @@
             "attack_object_name": "System Shutdown/Reboot",
             "capability_group": "5",
             "comments": "Where business ICT continuity arrangements include tested alternate processing and system restart or restoration procedures, they can reduce prolonged interruption of critical services following system shutdown/reboot.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3689,7 +3384,6 @@
             "attack_object_name": "Code Repositories",
             "capability_group": "8",
             "comments": "Repository read permissions restrict who can clone or export private source code. This limits collection by identities that have not been granted access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3701,7 +3395,6 @@
             "attack_object_name": "Poisoned Pipeline Execution",
             "capability_group": "8",
             "comments": "Restricting write access to CI/CD workflow files, build scripts, and protected branches prevents unauthorized users from inserting commands that run in pipelines.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3713,7 +3406,6 @@
             "attack_object_name": "Compromise Software Dependencies and Development Tools",
             "capability_group": "8",
             "comments": "Limiting who can publish to internal package and development-tool repositories reduces opportunities to insert tampered dependencies into builds.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3725,7 +3417,6 @@
             "attack_object_name": "Compromise Software Supply Chain",
             "capability_group": "8",
             "comments": "Restricting changes to application source and release branches helps prevent an attacker from inserting code into software produced for customers.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3737,7 +3428,6 @@
             "attack_object_name": "Supply Chain Compromise",
             "capability_group": "8",
             "comments": "Controlled repository write access and approved package sources limit software and dependency tampering before delivery or build.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3749,7 +3439,6 @@
             "attack_object_name": "Malicious Library",
             "capability_group": "8",
             "comments": "Restricting developers and build jobs to approved internal package sources can block installation of libraries from untrusted repositories. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3761,7 +3450,6 @@
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "8",
             "comments": "Restricting external collaborators and repository-sharing changes can block transfers of private source code through SaaS repository sharing. Users with legitimate download access may still export code by other means.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3773,7 +3461,6 @@
             "attack_object_name": "Valid Accounts",
             "capability_group": "8",
             "comments": "Enforced MFA or passkeys prevent a stolen password alone from being used to sign in as a valid user.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3785,7 +3472,6 @@
             "attack_object_name": "Default Accounts",
             "capability_group": "8",
             "comments": "Replacing default credentials and enforcing a second factor where default accounts remain enabled prevents password only access through those accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3797,7 +3483,6 @@
             "attack_object_name": "Domain Accounts",
             "capability_group": "8",
             "comments": "MFA enforced at domain sign in points prevents an attacker from using a stolen domain password by itself to log in.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3809,7 +3494,6 @@
             "attack_object_name": "Local Accounts",
             "capability_group": "8",
             "comments": "A second factor authentication on local logons prevents a compromised local password from being sufficient to authenticate.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3821,7 +3505,6 @@
             "attack_object_name": "Cloud Accounts",
             "capability_group": "8",
             "comments": "Cloud identity MFA or phishing-resistant sign in blocks password only access to protected cloud accounts, including privileged accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3833,7 +3516,6 @@
             "attack_object_name": "Brute Force",
             "capability_group": "8",
             "comments": "Authentication rate limits, lockouts, and MFA can prevent online guessing, spraying, and credential-stuffing attempts from producing a successful login.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3845,7 +3527,6 @@
             "attack_object_name": "Password Guessing",
             "capability_group": "8",
             "comments": "Login throttling and account lockouts restrict repeated online password guesses, while MFA blocks access even if a password is guessed correctly.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3857,7 +3538,6 @@
             "attack_object_name": "Password Spraying",
             "capability_group": "8",
             "comments": "Authentication throttling and blocking limit attempts to spray a few passwords across many accounts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3869,7 +3549,6 @@
             "attack_object_name": "Credential Stuffing",
             "capability_group": "8",
             "comments": "MFA and authentication controls that block automated or risky sign-ins prevent reused stolen username and password pairs from granting access.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3881,7 +3560,6 @@
             "attack_object_name": "External Remote Services",
             "capability_group": "8",
             "comments": "Requiring MFA at VPN and remote-access gateways blocks attackers who have only stolen remote-service passwords from establishing sessions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3893,7 +3571,6 @@
             "attack_object_name": "Remote Services",
             "capability_group": "8",
             "comments": "MFA at supported remote-service logons blocks password-only access through RDP, SSH, and cloud management services. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3905,7 +3582,6 @@
             "attack_object_name": "Remote Desktop Protocol",
             "capability_group": "8",
             "comments": "MFA at supported remote-service logons blocks password-only access through RDP, SSH, and cloud management services. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3917,7 +3593,6 @@
             "attack_object_name": "SSH",
             "capability_group": "8",
             "comments": "MFA at supported remote-service logons blocks password-only access through RDP, SSH, and cloud management services. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3929,7 +3604,6 @@
             "attack_object_name": "Cloud Services",
             "capability_group": "8",
             "comments": "MFA enforced on cloud remote-management and service consoles prevents password only use of those remote access paths.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3941,7 +3615,6 @@
             "attack_object_name": "Trusted Relationship",
             "capability_group": "8",
             "comments": "MFA on delegated supplier and partner account logons prevents compromised third-party passwords alone from opening trusted access sessions.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3953,7 +3626,6 @@
             "attack_object_name": "Code Repositories",
             "capability_group": "8",
             "comments": "MFA at private code repository logons prevents attackers with only stolen developer passwords from authenticating to clone code.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3965,7 +3637,6 @@
             "attack_object_name": "Multi-Factor Authentication Request Generation",
             "capability_group": "8",
             "comments": "Stronger authentication challenges, and limits on push requests reduce opportunities to gain access by repeatedly prompting a user to approve an MFA request.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3977,7 +3648,6 @@
             "attack_object_name": "Device Registration",
             "capability_group": "8",
             "comments": "Requiring verified MFA or a trusted enrollment context before adding a device prevents an attacker with just a stolen password from registering their own authentication factor.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -3989,7 +3659,6 @@
             "attack_object_name": "Account Manipulation",
             "capability_group": "8",
             "comments": "MFA for credential creation, role assignment, and device enrollment prevents password-only attackers from completing those account changes. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4001,7 +3670,6 @@
             "attack_object_name": "Additional Cloud Credentials",
             "capability_group": "8",
             "comments": "MFA required for cloud credential and key-creation operations prevents a password-only compromise from being used to issue additional credentials.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4013,7 +3681,6 @@
             "attack_object_name": "Additional Cloud Roles",
             "capability_group": "8",
             "comments": "Requiring MFA for additional cloud role grant operations prevents someone using only a stolen password from assigning new permissions. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4025,7 +3692,6 @@
             "attack_object_name": "Multi-Factor Authentication",
             "capability_group": "8",
             "comments": "Fail-safe account lock enforcement stops attackers from bypassing MFA and logging in with just a password if the verification step is disrupted or redirected in any unusual/unapproved ways",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4037,7 +3703,6 @@
             "attack_object_name": "Wi-Fi Networks",
             "capability_group": "8",
             "comments": "Requiring strong Wi-Fi authentication, such as certificate-backed device authentication with an additional user factor, blocks wireless association using only a stolen shared password.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4049,7 +3714,6 @@
             "attack_object_name": "Remote Email Collection",
             "capability_group": "8",
             "comments": "MFA on remote mailbox access may prevents email collection using just a stolen mailbox password alone.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4061,7 +3725,6 @@
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "8",
             "comments": "Requiring MFA-backed sessions for cloud storage reads prevents password-only access to protected cloud objects and storage APIs.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4073,7 +3736,6 @@
             "attack_object_name": "Data Destruction",
             "capability_group": "8",
             "comments": "For cloud storage operations that support it, MFA Delete requires an additional authentication factor before permanent object or version deletion. This safeguard does not cover other ways to destroy data.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4085,7 +3747,6 @@
             "attack_object_name": "Application Access Token",
             "capability_group": "8",
             "comments": "Requiring proof of a bound cryptographic key, proof-of-possession bound tokens ensure that intercepted tokens cannot be used from unauthorized clients",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4097,7 +3758,6 @@
             "attack_object_name": "Web Session Cookie",
             "capability_group": "8",
             "comments": "Device-bound web sessions can reject an exported cookie replayed from an untrusted client. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4109,7 +3769,6 @@
             "attack_object_name": "Additional Email Delegate Permissions",
             "capability_group": "8",
             "comments": "Requiring an MFA check for assigning additional mailbox delegations may prevent an adversary with manipulating email access without additional authentication.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4121,7 +3780,6 @@
             "attack_object_name": "Additional Container Cluster Roles",
             "capability_group": "8",
             "comments": "Requiring MFA for accounts  who grant container cluster roles can block password-only attempts to expand cluster privileges.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4133,7 +3791,6 @@
             "attack_object_name": "Password Cracking",
             "capability_group": "8",
             "comments": "MFA may prevent a recovered password from being used alone to enter protected accounts.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4145,7 +3802,6 @@
             "attack_object_name": "Create Account",
             "capability_group": "8",
             "comments": "If creating accounts requires a privileged authenticated session and a separate MFA, then attackers with only stolen administrator passwords cannot readily provision new accounts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4157,7 +3813,6 @@
             "attack_object_name": "Local Account",
             "capability_group": "8",
             "comments": "If creating accounts requires a privileged authenticated session and a separate MFA, then attackers with only stolen administrator passwords cannot readily provision new accounts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4169,7 +3824,6 @@
             "attack_object_name": "Domain Account",
             "capability_group": "8",
             "comments": "If creating accounts requires a privileged authenticated session and a separate MFA, then attackers with only stolen administrator passwords cannot readily provision new accounts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4181,7 +3835,6 @@
             "attack_object_name": "Cloud Account",
             "capability_group": "8",
             "comments": "If creating accounts requires a privileged authenticated session and a separate MFA, then attackers with only stolen administrator passwords cannot readily provision new accounts. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4193,7 +3846,6 @@
             "attack_object_name": "Data from Information Repositories",
             "capability_group": "8",
             "comments": "Requiring MFA for entry to protected information repositories can prevent stolen passwords alone from granting access used to collect repository data.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4205,7 +3857,6 @@
             "attack_object_name": "Email Collection",
             "capability_group": "8",
             "comments": "MFA on remote email access can prevent adversaries with stolen mailbox credentials from authenticating to collect messages. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4217,7 +3868,6 @@
             "attack_object_name": "Modify Authentication Process",
             "capability_group": "8",
             "comments": "Where the identity system enforces MFA through a separately protected and fail-closed authentication path, attackers cannot necessarily bypass authentication just by changing a password-only component. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4229,7 +3879,6 @@
             "attack_object_name": "Domain Controller Authentication",
             "capability_group": "8",
             "comments": "MFA protected domain-controller logons and sensitive authentication-administration operations can limit password-only access used to alter domain authentication.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4241,7 +3890,6 @@
             "attack_object_name": "Pluggable Authentication Modules",
             "capability_group": "8",
             "comments": "MFA on privileged entry points to systems using PAM can restrict password-only access to edit authentication-module configurations. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4253,7 +3901,6 @@
             "attack_object_name": "Network Device Authentication",
             "capability_group": "8",
             "comments": "Requiring MFA for network-device administration can block stolen passwords alone from giving attackers access to modify device authentication settings. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4265,7 +3912,6 @@
             "attack_object_name": "Hybrid Identity",
             "capability_group": "8",
             "comments": "MFA on hybrid identity administrator sessions and sensitive connector configuration paths can block password-only changes to identity synchronization or authentication settings.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4277,7 +3923,6 @@
             "attack_object_name": "Modify System Image",
             "capability_group": "8",
             "comments": "MFA on administrative access to supported network devices can reduce unauthorized firmware or system-image changes made with stolen operator passwords. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4289,7 +3934,6 @@
             "attack_object_name": "Patch System Image",
             "capability_group": "8",
             "comments": "MFA at network-device management interfaces can prevent password-only attackers from reaching operations used to patch a system image. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4301,7 +3945,6 @@
             "attack_object_name": "Downgrade System Image",
             "capability_group": "8",
             "comments": "MFA required for privileged network-device management can restrict unauthorized image downgrade actions attempted with stolen credentials. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4313,7 +3956,6 @@
             "attack_object_name": "Network Boundary Bridging",
             "capability_group": "8",
             "comments": "MFA for network-boundary device administrator sessions can block password-only access used to alter bridging or forwarding rules. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4325,7 +3967,6 @@
             "attack_object_name": "Network Address Translation Traversal",
             "capability_group": "8",
             "comments": "Requiring MFA before changing NAT and network-device configurations can restrict password-only attempts to enable unauthorized boundary traversal. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4337,7 +3978,6 @@
             "attack_object_name": "Network Sniffing",
             "capability_group": "8",
             "comments": "MFA may prevent credentials captured in that traffic from being reused alone to authenticate to protected services. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4349,7 +3989,6 @@
             "attack_object_name": "Software Deployment Tools",
             "capability_group": "8",
             "comments": "MFA at deployment-tool consoles and privileged job-creation operations can stop stolen passwords alone from granting access to issue deployment commands.",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4361,7 +4000,6 @@
             "attack_object_name": "Steal Web Session Cookie",
             "capability_group": "8",
             "comments": "Phishing-resistant authentication can reduce AiTM login flows that yield session cookies, while device-bound conditional access may prevent replay of stolen cookies from other devices. ",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4372,7 +4010,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4383,7 +4020,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4394,7 +4030,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4405,7 +4040,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4416,7 +4050,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4427,7 +4060,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4438,7 +4070,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4449,7 +4080,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4460,7 +4090,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4471,7 +4100,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4482,7 +4110,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4493,7 +4120,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4504,7 +4130,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "7",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4515,7 +4140,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "8",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4526,7 +4150,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4537,7 +4160,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4548,7 +4170,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4559,7 +4180,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4570,7 +4190,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4581,7 +4200,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4592,7 +4210,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4603,7 +4220,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "6",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4614,7 +4230,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4625,7 +4240,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4636,7 +4250,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4647,7 +4260,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4658,7 +4270,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4669,7 +4280,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4680,7 +4290,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4691,7 +4300,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4702,7 +4310,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4713,7 +4320,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4724,7 +4330,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4735,7 +4340,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4746,7 +4350,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4757,7 +4360,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4768,7 +4370,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4779,7 +4380,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4790,7 +4390,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4801,7 +4400,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4812,7 +4410,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         },
@@ -4823,7 +4420,6 @@
             "attack_object_id": null,
             "attack_object_name": null,
             "capability_group": "5",
-            "mitigations": [],
             "references": [],
             "status": "complete"
         }
