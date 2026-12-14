@@ -1693,6 +1693,14 @@ def build_about_pages(url_prefix: str, breadcrumbs: list):
 
     build_about_page(
         url_prefix=url_prefix,
+        url_suffix="about/methodology/iso-scope",
+        breadcrumbs=methodology_breadcrumbs,
+        template_path="methodology/iso_scope.html.j2",
+        title="ISO Mapping Scope",
+    )
+
+    build_about_page(
+        url_prefix=url_prefix,
         url_suffix="about/methodology/cis-scope",
         breadcrumbs=methodology_breadcrumbs,
         template_path="methodology/cis_scope.html.j2",

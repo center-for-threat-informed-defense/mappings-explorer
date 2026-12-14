@@ -292,6 +292,7 @@ def add_background_colors(attack_version_data):
         "cri_profile": "CRI Profile",
         "csa_ccm": "CSA CCM",
         "cis": "CIS Controls",
+        "iso": "ISO/IEC 27001",
     }
     max_score = 0
     min_score = 100000
