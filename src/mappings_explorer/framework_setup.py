@@ -622,6 +622,8 @@ def get_description_location(
         folder_name = DATA_DIR / "csa_ccm"
     elif project.id == "cis":
         folder_name = DATA_DIR / "cis"
+    elif project.id == "iso":
+        folder_name = DATA_DIR / "iso"
 
     file_name = folder_name / f"{project.id}-{version}_descriptions.json"
     if group:
