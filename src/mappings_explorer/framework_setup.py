@@ -452,9 +452,9 @@ def load_projects():
      analysis and decision-making for cybersecurity control program design and
      implementation. """
     cis.attackDomains = ["Enterprise", "Mobile"]
-    cis.attackDomain = csa_ccm.attackDomains[0]
+    cis.attackDomain = cis.attackDomains[0]
     cis.attackVersions = ["19.1"]
-    cis.attackVersion = csa_ccm.attackVersions[0]
+    cis.attackVersion = cis.attackVersions[0]
     cis.versions = ["8.1.2"]
     cis.validVersions = [
         ("8.1.2", "19.1", "Enterprise"),
