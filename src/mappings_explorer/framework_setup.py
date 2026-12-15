@@ -174,10 +174,10 @@ def load_projects():
     kev.versions = ["07.28.2025", "02.13.2025"]
     kev.attackVersions = ["16.1", "15.1"]
     kev.validVersions = [
-        ("07.28.2025", "16.1", "Mobile"),
-        ("07.28.2025", "16.1", "Enterprise"),
         ("02.13.2025", "15.1", "Mobile"),
         ("02.13.2025", "15.1", "Enterprise"),
+        ("07.28.2025", "16.1", "Mobile"),
+        ("07.28.2025", "16.1", "Enterprise"),
     ]
     kev.has_non_mappables = False
     kev.mappings = []
@@ -452,13 +452,13 @@ def load_projects():
      analysis and decision-making for cybersecurity control program design and
      implementation. """
     cis.attackDomains = ["Enterprise", "Mobile"]
-    cis.attackDomain = csa_ccm.attackDomains[0]
+    cis.attackDomain = cis.attackDomains[0]
     cis.attackVersions = ["19.1"]
-    cis.attackVersion = csa_ccm.attackVersions[0]
+    cis.attackVersion = cis.attackVersions[0]
     cis.versions = ["8.1.2"]
     cis.validVersions = [
-        ("8.1.2", "19.1", "Enterprise"),
         ("8.1.2", "19.1", "Mobile"),
+        ("8.1.2", "19.1", "Enterprise"),
     ]
     cis.mappings = []
     cis.resources = [
