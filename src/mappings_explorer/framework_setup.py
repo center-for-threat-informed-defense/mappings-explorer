@@ -27,6 +27,7 @@ class ExternalControl:
     capability_groups = []
     mappings = []
     capabilities = []
+    display_capability_name: bool = False
     non_mappables = []
     has_non_mappables = True
     has_non_mappable_comments = False
@@ -516,6 +517,7 @@ def load_projects():
     ]
     iso.has_non_mappable_comments = False
     iso.has_non_mappables = False
+    iso.display_capability_name = True
 
     projects = [
         iso,
