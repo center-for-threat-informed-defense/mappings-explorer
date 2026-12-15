@@ -457,8 +457,8 @@ def load_projects():
     cis.attackVersion = cis.attackVersions[0]
     cis.versions = ["8.1.2"]
     cis.validVersions = [
-        ("8.1.2", "19.1", "Enterprise"),
         ("8.1.2", "19.1", "Mobile"),
+        ("8.1.2", "19.1", "Enterprise"),
     ]
     cis.mappings = []
     cis.resources = [

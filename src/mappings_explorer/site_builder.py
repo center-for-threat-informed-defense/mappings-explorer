@@ -592,23 +592,11 @@ def build_external_pages(projects: list, url_prefix: str, breadcrumbs: list):
         dir = external_dir / project.id
         dir.mkdir(parents=True, exist_ok=True)
         logger.info("Parsing project " + project.id)
-        if not project.validVersions:
-            continue
-
-        # Keep the existing version pair and prefer its default-domain page.
-        default_combo = project.validVersions[-1]
-        default_project_version, default_attack_version, _ = default_combo
-        preferred_combo = (
-            default_project_version,
-            default_attack_version,
-            project.attackDomain,
-        )
-        if preferred_combo in project.validVersions:
-            default_combo = preferred_combo
-
-        for combo in project.validVersions:
-            logger.debug(f"Creating pages for version combo: {combo}")
-            project_version, attack_version, attack_domain = combo
+        for index, validCombo in enumerate(project.validVersions):
+            logger.debug(f"Creating pages for version combo: {validCombo}")
+            attack_version = validCombo[1]
+            project_version = validCombo[0]
+            attack_domain = validCombo[2]
             a = f"attack-{attack_version}"
             d = f"domain-{attack_domain.lower()}"
             p = f"{project.id}-{project_version}"
@@ -643,9 +631,13 @@ def build_external_pages(projects: list, url_prefix: str, breadcrumbs: list):
                 attack_domain=attack_domain,
                 breadcrumbs=nav,
             )
-            logger.debug(f"Built all pages for version combo: {combo}")
-            if combo == default_combo:
-                logger.debug(f"Copying default version combo to homepage: {combo}")
+            logger.debug(f"Built all pages for version combo: {validCombo}")
+            # for the most up to date combo, copy the pages higher up the directory
+            if index == len(project.validVersions) - 1:
+                logger.debug(
+                    "Copying the most recent version pair into main directory ",
+                    str(validCombo),
+                )
                 shutil.copytree(domain_dir, dir, dirs_exist_ok=True)
 
 
