@@ -175,10 +175,10 @@ def load_projects():
     kev.versions = ["07.28.2025", "02.13.2025"]
     kev.attackVersions = ["16.1", "15.1"]
     kev.validVersions = [
-        ("07.28.2025", "16.1", "Mobile"),
-        ("07.28.2025", "16.1", "Enterprise"),
         ("02.13.2025", "15.1", "Mobile"),
         ("02.13.2025", "15.1", "Enterprise"),
+        ("07.28.2025", "16.1", "Mobile"),
+        ("07.28.2025", "16.1", "Enterprise"),
     ]
     kev.has_non_mappables = False
     kev.mappings = []
