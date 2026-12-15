@@ -431,7 +431,9 @@ def load_projects():
             "label": "Mapping Scope",
         },
         {
-            "link": "http://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4",
+            "link": (
+                "http://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4"
+            ),
             "label": "CSA CCM (External link)",
             "external": True,
         },
@@ -482,9 +484,17 @@ def load_projects():
     iso = ExternalControl()
     iso.id = "iso"
     iso.label = "ISO/IEC 27001"
-    iso.description = """
-    ISO/IEC 27001 is an international standard for establishing, implementing, maintaining, and continually improving an information security management system (ISMS). The Annex A security controls, derived from ISO/IEC 27002, support the management of information security risk. These mappings connect ISO/IEC 27001 security controls to real-world adversary behaviors as described in the MITRE ATT&CK® knowledge base. This connection enables organizations to integrate threat intelligence into the ISMS risk assessment and treatment process, identify potential gaps in security control coverage, and inform the selection and implementation of security controls.
-    """
+    iso.description = (
+        "\n    ISO/IEC 27001 is an international standard for establishing, "
+        "implementing, maintaining, and continually improving an information security "
+        "management system (ISMS). The Annex A security controls, derived from ISO/IEC "
+        "27002, support the management of information security risk. These mappings "
+        "connect ISO/IEC 27001 security controls to real-world adversary behaviors as "
+        "described in the MITRE ATT&CK® knowledge base. This connection enables "
+        "organizations to integrate threat intelligence into the ISMS risk assessment "
+        "and treatment process, identify potential gaps in security control coverage, "
+        "and inform the selection and implementation of security controls.\n    "
+    )
     iso.attackDomains = ["Enterprise"]
     iso.attackDomain = csa_ccm.attackDomains[0]
     iso.attackVersions = ["19.1"]
