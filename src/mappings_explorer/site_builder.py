@@ -312,6 +312,10 @@ def build_external_landing(
             ("comments", "Comments"),
             ("references", "References"),
         ]
+    if project.id == "iso":
+        info_box_headers = [
+            ("comments", "Comments"),
+        ]
     if (
         project.id == "azure"
         or project.id == "aws"
