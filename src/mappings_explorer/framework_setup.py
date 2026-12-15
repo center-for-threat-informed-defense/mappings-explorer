@@ -503,11 +503,6 @@ def load_projects():
             "link": "about/methodology/iso-scope/",
             "label": "Mapping Scope",
         },
-        {
-            "link": "https://www.iso.org/standard/54534.html",
-            "label": "ISO 27001 (External link)",
-            "external": True,
-        },
     ]
     iso.has_non_mappable_comments = False
     iso.has_non_mappables = False

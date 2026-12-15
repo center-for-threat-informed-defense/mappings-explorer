@@ -133,6 +133,7 @@ def parse_capability_groups(
         or project.id == "cri_profile"
         or project.id == "csa_ccm"
         or project.id == "cis"
+        or project.id == "iso"
     ):
         # if the project has non mappable comments and we are therefore building the
         # capability page even though it is non_mappable, get non_mappable capabilities'
