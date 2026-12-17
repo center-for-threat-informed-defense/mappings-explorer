@@ -27,7 +27,260 @@
             "8": "Technological"
         }
     },
-    "mapping_objects": [
+        "mapping_objects": [
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1559",
+            "attack_object_name": "Inter-Process Communication",
+            "capability_group": "8",
+            "comments": "User endpoint protection can help prevent malicious execution through restricting Office application child processes.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1555.005",
+            "attack_object_name": "Password Managers",
+            "capability_group": "8",
+            "comments": "User endpoint protection can help prevent credential theft through updating password management software.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1555.003",
+            "attack_object_name": "Credentials from Web Browsers",
+            "capability_group": "8",
+            "comments": "User endpoint protection can help prevent exploitation of browser vulnerabilities to extract stored credentials.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1555",
+            "attack_object_name": "Credentials from Password Stores",
+            "capability_group": "8",
+            "comments": "User endpoint protection can help mitigate credential theft through regular software updates.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1059.005",
+            "attack_object_name": "Visual Basic",
+            "capability_group": "8",
+            "comments": "User endpoint protection can help prevent Visual Basic scripts from executing malicious downloaded content.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1059",
+            "attack_object_name": "Command and Scripting Interpreter",
+            "capability_group": "8",
+            "comments": "User endpoint protection can help prevent malicious script execution through attack surface reduction rules.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.1",
+            "capability_description": "User endpoint devices",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1052.001",
+            "attack_object_name": "Exfiltration over USB",
+            "capability_group": "8",
+            "comments": "USB device restrictions can prevent adversaries from transferring collected information to external drives.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1490",
+            "attack_object_name": "Inhibit System Recovery",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate inhibited system recovery through isolating and protecting backups from unauthorized access and destruction.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1561.001",
+            "attack_object_name": "Disk Content Wipe",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate disk content wiping through restoring lost data from backups.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1561",
+            "attack_object_name": "Disk Wipe",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate disk wiping through maintaining protected, off-system backups.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1491.002",
+            "attack_object_name": "External Defacement",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate external defacement through restoring affected public-facing content from backups.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1561.002",
+            "attack_object_name": "Disk Structure Wipe",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate disk structure wiping through restoring affected systems from backups.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1491",
+            "attack_object_name": "Defacement",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate defacement through restoring original data from protected backups.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1486",
+            "attack_object_name": "Data Encrypted for Impact",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate data encryption for impact through regularly creating and testing protected backups.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1485.001",
+            "attack_object_name": "Lifecycle-Triggered Deletion",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate lifecycle-triggered deletion through maintaining protected backup copies of data.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.13",
+            "capability_description": "Information backup",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1485",
+            "attack_object_name": "Data Destruction",
+            "capability_group": "8",
+            "comments": "Information backup can help mitigate data destruction through maintaining protected, off-system backups for data restoration.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.12",
+            "capability_description": "Data leakage prevention",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1005",
+            "attack_object_name": "Data from Local System",
+            "capability_group": "8",
+            "comments": "Data leakage prevention can help mitigate unauthorized data collection through restricting access to sensitive data.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.12",
+            "capability_description": "Data leakage prevention",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1020.001",
+            "attack_object_name": "Traffic Duplication",
+            "capability_group": "8",
+            "comments": "Data leakage prevention can help mitigate unauthorized data transfers through enforcing data flow restrictions.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.11",
+            "capability_description": "Data masking",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1213.006",
+            "attack_object_name": "Databases",
+            "capability_group": "8",
+            "comments": "Data masking can help mitigate unauthorized disclosure of sensitive database information through masking sensitive data fields.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.11",
+            "capability_description": "Data masking",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1213",
+            "attack_object_name": "Data from Information Repositories",
+            "capability_group": "8",
+            "comments": "Data masking can help mitigate exposure of sensitive information collected from repositories through obscuring sensitive values.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.11",
+            "capability_description": "Data masking",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1530",
+            "attack_object_name": "Data from Cloud Storage",
+            "capability_group": "8",
+            "comments": "Data masking can help mitigate unauthorized disclosure of sensitive cloud data through encryption or obfuscation.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.11",
+            "capability_description": "Data masking",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1039",
+            "attack_object_name": "Data from Network Shared Drive",
+            "capability_group": "8",
+            "comments": "Data masking can help mitigate exposure of sensitive information collected from shared drives through obfuscation.",
+            "references": [],
+            "status": "complete"
+        },
+        {
+            "capability_id": "8.11",
+            "capability_description": "Data masking",
+            "mapping_type": "mitigates",
+            "attack_object_id": "T1005",
+            "attack_object_name": "Data from Local System",
+            "capability_group": "8",
+            "comments": "Data masking can help mitigate exposure of sensitive information collected from local systems through obfuscation.",
+            "references": [],
+            "status": "complete"
+        },
         {
             "capability_id": "8.3",
             "capability_description": "Information access restriction",
@@ -35,7 +288,7 @@
             "attack_object_id": "T1537",
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "8",
-            "comments": "Restrictions on external sharing and cross-account transfers can prevent adversaries from moving information into cloud accounts under their control.",
+            "comments": "Information access restriction can help prevent unauthorized disclosure through restricting external sharing of sensitive information.",
             "references": [],
             "status": "complete"
         },
@@ -46,7 +299,7 @@
             "attack_object_id": "T1486",
             "attack_object_name": "Data Encrypted for Impact",
             "capability_group": "8",
-            "comments": "Filesystem authorization boundaries can prevent ransomware from encrypting resources for which the compromised identity lacks modification privileges.",
+            "comments": "Information access restriction can help mitigate unauthorized data encryption through restricting write access to sensitive files and directories.",
             "references": [],
             "status": "complete"
         },
@@ -90,7 +343,7 @@
             "attack_object_id": "T1565",
             "attack_object_name": "Data Manipulation",
             "capability_group": "8",
-            "comments": "Resource-level modification restrictions can prevent adversaries from tampering with information to influence business processes or conceal activity.",
+            "comments": "Information access restriction can help prevent unauthorized data manipulation through enforcing least privilege and restricting write permissions.",
             "references": [],
             "status": "complete"
         },
@@ -101,7 +354,7 @@
             "attack_object_id": "T1222.002",
             "attack_object_name": "Linux and Mac Permissions",
             "capability_group": "8",
-            "comments": "Unauthorized changes to filesystem ownership and permission settings can be prevented through appropriate authorization boundaries.",
+            "comments": "Information access restriction can help prevent unauthorized permission modifications through restricting privileges to modify file and directory permissions.",
             "references": [],
             "status": "complete"
         },
@@ -112,7 +365,7 @@
             "attack_object_id": "T1222.001",
             "attack_object_name": "Windows Permissions",
             "capability_group": "8",
-            "comments": "Restricting ownership changes and security descriptor modification can prevent adversaries from bypassing Windows filesystem permissions.",
+            "comments": "Information access restriction can help prevent unauthorized permission modifications through restricting privileges to modify file and directory permissions.",
             "references": [],
             "status": "complete"
         },
@@ -123,7 +376,7 @@
             "attack_object_id": "T1222",
             "attack_object_name": "File and Directory Permissions Modification",
             "capability_group": "8",
-            "comments": "Limiting ownership and permission management capabilities prevents adversaries from weakening filesystem protections.",
+            "comments": "Information access restriction can help prevent unauthorized permission modifications through restricting privileges to modify file and directory permissions.",
             "references": [],
             "status": "complete"
         },
@@ -134,7 +387,7 @@
             "attack_object_id": "T1098.004",
             "attack_object_name": "SSH Authorized Keys",
             "capability_group": "8",
-            "comments": "Protecting SSH authentication files against unauthorized modification can prevent adversaries from introducing keys for persistent access.",
+            "comments": "Protecting SSH authentication files against unauthorized modification can prevent adversaries from introducing keys.",
             "references": [],
             "status": "complete"
         },
@@ -178,7 +431,7 @@
             "attack_object_id": "T1552",
             "attack_object_name": "Unsecured Credentials",
             "capability_group": "8",
-            "comments": "Restrictive permissions and cryptographic protections can limit adversary access to exposed authentication material.",
+            "comments": "Information access restriction can help mitigate credential theft through restricting access to stored authentication information.",
             "references": [],
             "status": "complete"
         },
@@ -189,18 +442,7 @@
             "attack_object_id": "T1083",
             "attack_object_name": "File and Directory Discovery",
             "capability_group": "8",
-            "comments": "Restricting directory enumeration permissions can prevent adversaries from identifying protected filesystem resources.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.3",
-            "capability_description": "Information access restriction",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1119",
-            "attack_object_name": "Automated Collection",
-            "capability_group": "8",
-            "comments": "Application-specific authorization can prevent unauthorized scripts and automated tools from retrieving protected datasets.",
+            "comments": "Restricting directory enumeration permissions can prevent adversaries from identifying protected file system resources.",
             "references": [],
             "status": "complete"
         },
@@ -211,7 +453,7 @@
             "attack_object_id": "T1114.003",
             "attack_object_name": "Email Forwarding Rule",
             "capability_group": "8",
-            "comments": "Where external forwarding is technically prohibited, adversaries can be prevented from automatically redirecting sensitive correspondence to accounts they control.",
+            "comments": "Information access restriction can help mitigate unauthorized email collection through restricting access to mailboxes and associated email permissions.",
             "references": [],
             "status": "complete"
         },
@@ -222,7 +464,7 @@
             "attack_object_id": "T1114.002",
             "attack_object_name": "Remote Email Collection",
             "capability_group": "8",
-            "comments": "Conditional access and mailbox permissions can restrict adversaries from retrieving email through remote services.",
+            "comments": "Information access restriction can help mitigate unauthorized email collection through restricting access to mailboxes and associated email permissions.",
             "references": [],
             "status": "complete"
         },
@@ -233,7 +475,7 @@
             "attack_object_id": "T1114.001",
             "attack_object_name": "Local Email Collection",
             "capability_group": "8",
-            "comments": "Protecting locally stored mailbox files through restrictive permissions and encryption can prevent unauthorized email extraction.",
+            "comments": "Information access restriction can help mitigate unauthorized email collection through restricting access to mailboxes and associated email permissions.",
             "references": [],
             "status": "complete"
         },
@@ -244,7 +486,7 @@
             "attack_object_id": "T1114",
             "attack_object_name": "Email Collection",
             "capability_group": "8",
-            "comments": "Mailbox authorization and message encryption can restrict adversary collection of confidential correspondence.",
+            "comments": "Information access restriction can help mitigate unauthorized email collection through restricting access to mailboxes and associated email permissions.",
             "references": [],
             "status": "complete"
         },
@@ -354,7 +596,7 @@
             "attack_object_id": "T1213.001",
             "attack_object_name": "Confluence",
             "capability_group": "8",
-            "comments": "Enforcing space and page permissions can prevent adversaries from retrieving restricted documentation within Confluence.",
+            "comments": "Information access restriction can help prevent unauthorized permission modifications through restricting privileges to modify file and directory permissions.",
             "references": [],
             "status": "complete"
         },
@@ -365,7 +607,7 @@
             "attack_object_id": "T1213",
             "attack_object_name": "Data from Information Repositories",
             "capability_group": "8",
-            "comments": "Repository-level authorization reduces opportunities for adversaries to mine confidential business information.",
+            "comments": "Repository-level authorization and enforcement of least privilege can reduce opportunities for adversaries to collect information.",
             "references": [],
             "status": "complete"
         },
@@ -376,18 +618,7 @@
             "attack_object_id": "T1025",
             "attack_object_name": "Data from Removable Media",
             "capability_group": "8",
-            "comments": "Encrypting sensitive files on portable storage can prevent adversaries from collecting their contents without the necessary decryption credentials.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.3",
-            "capability_description": "Information access restriction",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1039",
-            "attack_object_name": "Data from Network Shared Drive",
-            "capability_group": "8",
-            "comments": "Granular network share permissions limit the files an adversary can retrieve using a compromised identity.",
+            "comments": "Information access restriction can help prevent unauthorized collection through restricting access to sensitive data on removable media.",
             "references": [],
             "status": "complete"
         },
@@ -398,7 +629,7 @@
             "attack_object_id": "T1005",
             "attack_object_name": "Data from Local System",
             "capability_group": "8",
-            "comments": "Filesystem permissions and encryption with separately protected keys can prevent adversaries from retrieving sensitive local files",
+            "comments": "Information access restriction can help prevent unauthorized collection through restricting access to sensitive local data.",
             "references": [],
             "status": "complete"
         },
@@ -409,7 +640,7 @@
             "attack_object_id": "T1078.004",
             "attack_object_name": "Cloud Accounts",
             "capability_group": "8",
-            "comments": "Evaluating device trust and connection context can restrict the abuse of compromised cloud identities.",
+            "comments": "Information access restriction can help mitigate the abuse of valid cloud accounts through enforcing least privilege and limiting access to sensitive information.",
             "references": [],
             "status": "complete"
         },
@@ -420,7 +651,7 @@
             "attack_object_id": "T1078",
             "attack_object_name": "Valid Accounts",
             "capability_group": "8",
-            "comments": "Conditional access policies can prevent adversaries from using compromised credentials under untrusted authentication conditions.",
+            "comments": "Information access restriction can help mitigate the abuse of valid accounts through enforcing least privilege and limiting access to sensitive information.",
             "references": [],
             "status": "complete"
         },
@@ -978,43 +1209,10 @@
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1557.004",
-            "attack_object_name": "Evil Twin",
+            "attack_object_id": "T1559.002",
+            "attack_object_name": "Dynamic Data Exchange",
             "capability_group": "8",
-            "comments": "Connections to fraudulent wireless access points can be prevented by requiring authentication against trusted network infrastructure.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1557",
-            "attack_object_name": "Adversary-in-the-Middle",
-            "capability_group": "8",
-            "comments": "The use of authenticated communication protocols can prevent adversaries from impersonating trusted network participants to intercept or manipulate traffic.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1040",
-            "attack_object_name": "Network Sniffing",
-            "capability_group": "8",
-            "comments": "Encrypted network communications can render intercepted sensitive information unreadable to adversaries.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1219",
-            "attack_object_name": "Remote Access Tools",
-            "capability_group": "8",
-            "comments": "This technique may be mitigated by preventing the installation of unauthorized remote access software used for command and control.",
+            "comments": "User endpoint protection can help prevent DDE attacks through attack surface reduction rules.",
             "references": [],
             "status": "complete"
         },
@@ -1044,61 +1242,6 @@
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1098",
-            "attack_object_name": "Account Manipulation",
-            "capability_group": "8",
-            "comments": "Administrative privilege restrictions can limit an adversary's ability to modify existing accounts or associated permissions.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1078",
-            "attack_object_name": "Valid Accounts",
-            "capability_group": "8",
-            "comments": "Requiring trusted devices for authentication can prevent compromised credentials from being used on unauthorized systems.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1110.003",
-            "attack_object_name": "Password Spraying",
-            "capability_group": "8",
-            "comments": "Authentication throttling across multiple accounts can restrict adversaries from testing commonly used passwords at scale.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1110.001",
-            "attack_object_name": "Password Guessing",
-            "capability_group": "8",
-            "comments": "Repeated password guessing can be disrupted by limiting unsuccessful authentication attempts.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1110",
-            "attack_object_name": "Brute Force",
-            "capability_group": "8",
-            "comments": "Authentication mechanisms such as account lockout and rate limiting can restrict repeated attempts to compromise credentials.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
             "attack_object_id": "T1005",
             "attack_object_name": "Data from Local System",
             "capability_group": "8",
@@ -1121,32 +1264,10 @@
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1046",
-            "attack_object_name": "Network Service Discovery",
+            "attack_object_id": "T1189",
+            "attack_object_name": "Drive-by Compromise",
             "capability_group": "8",
-            "comments": "Host-based firewalls can limit the visibility of network services that adversaries attempt to enumerate.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1133",
-            "attack_object_name": "External Remote Services",
-            "capability_group": "8",
-            "comments": "Unauthorized access through externally accessible services may be prevented through network filtering and authentication requirements.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1546.016",
-            "attack_object_name": "Installer Packages",
-            "capability_group": "8",
-            "comments": "Limiting package installation to authorized users and trusted software can prevent execution through malicious installer packages.",
+            "comments": "User endpoint protection can help prevent browser exploitation through updating browsers and plugins.",
             "references": [],
             "status": "complete"
         },
@@ -1157,18 +1278,7 @@
             "attack_object_id": "T1204.002",
             "attack_object_name": "Malicious File",
             "capability_group": "8",
-            "comments": "Endpoint malware prevention mechanisms can block malicious payloads when users attempt to open or execute compromised files.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1210",
-            "attack_object_name": "Exploitation of Remote Services",
-            "capability_group": "8",
-            "comments": "Exposure to this technique can be reduced by patching vulnerable services and limiting their network accessibility.",
+            "comments": "User endpoint protection can help prevent malicious file execution through attack surface reduction rules.",
             "references": [],
             "status": "complete"
         },
@@ -1187,21 +1297,10 @@
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1211",
-            "attack_object_name": "Exploitation for Stealth",
-            "capability_group": "8",
-            "comments": "Applying security patches addresses vulnerabilities that adversaries could exploit to circumvent existing security mechanisms.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
             "attack_object_id": "T1068",
             "attack_object_name": "Exploitation for Privilege Escalation",
             "capability_group": "8",
-            "comments": "Adversaries may be prevented from obtaining elevated privileges through the remediation of known software vulnerabilities.",
+            "comments": "User endpoint protection can help mitigate privilege escalation through patching software vulnerabilities that could enable unauthorized access to protected information.",
             "references": [],
             "status": "complete"
         },
@@ -1220,10 +1319,10 @@
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1025",
-            "attack_object_name": "Data from Removable Media",
+            "attack_object_id": "T1006",
+            "attack_object_name": "Direct Volume Access",
             "capability_group": "8",
-            "comments": "Preventing systems from accessing unauthorized removable media limits opportunities for adversaries to collect information from these devices.",
+            "comments": "User endpoint protection can help prevent unauthorized data collection through blocking malicious backup-related operations.",
             "references": [],
             "status": "complete"
         },
@@ -1231,10 +1330,10 @@
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1052.001",
-            "attack_object_name": "Exfiltration over USB",
+            "attack_object_id": "T1059.007",
+            "attack_object_name": "JavaScript",
             "capability_group": "8",
-            "comments": "USB device restrictions can prevent adversaries from transferring collected information to external drives.",
+            "comments": "User endpoint protection can help prevent JavaScript from executing malicious downloaded content.",
             "references": [],
             "status": "complete"
         },
@@ -1245,7 +1344,7 @@
             "attack_object_id": "T1052",
             "attack_object_name": "Exfiltration Over Physical Medium",
             "capability_group": "8",
-            "comments": "This technique may be mitigated by restricting the transfer of sensitive information to external storage devices.",
+            "comments": "User endpoint protection can help prevent unauthorized information transfers through restricting removable media use.",
             "references": [],
             "status": "complete"
         },
@@ -1257,17 +1356,6 @@
             "attack_object_name": "Replication Through Removable Media",
             "capability_group": "8",
             "comments": "Limiting the use of portable storage reduces opportunities for malware to propagate between systems.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.1",
-            "capability_description": "User endpoint devices",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1200",
-            "attack_object_name": "Hardware Additions",
-            "capability_group": "8",
-            "comments": "Unauthorized hardware additions can be prevented by restricting peripheral connections to trusted devices.",
             "references": [],
             "status": "complete"
         },
@@ -2218,76 +2306,6 @@
             "status": "complete"
         },
         {
-            "capability_id": "5.9",
-            "capability_description": "Inventory of information and other associated assets",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.3",
-            "capability_description": "Segregation of duties",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.8",
-            "capability_description": "Information security in project management",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.7",
-            "capability_description": "Threat intelligence",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.6",
-            "capability_description": "Contact with special interest groups",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.5",
-            "capability_description": "Contact with authorities",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.4",
-            "capability_description": "Management responsibilities",
-            "mapping_type": "non_mappable",
-            "attack_object_id": null,
-            "attack_object_name": null,
-            "capability_group": "5",
-            "references": [],
-            "status": "complete"
-        },
-        {
             "capability_id": "5.19",
             "capability_description": "Information security in supplier relationships",
             "mapping_type": "mitigates",
@@ -2828,7 +2846,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1003",
             "attack_object_name": "OS Credential Dumping",
@@ -2839,7 +2857,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1003.003",
             "attack_object_name": "NTDS",
@@ -2850,7 +2868,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1005",
             "attack_object_name": "Data from Local System",
@@ -2861,7 +2879,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1020.001",
             "attack_object_name": "Traffic Duplication",
@@ -2872,7 +2890,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1025",
             "attack_object_name": "Data from Removable Media",
@@ -2883,7 +2901,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1040",
             "attack_object_name": "Network Sniffing",
@@ -2894,7 +2912,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1041",
             "attack_object_name": "Exfiltration Over C2 Channel",
@@ -2905,7 +2923,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1048",
             "attack_object_name": "Exfiltration Over Alternative Protocol",
@@ -2916,7 +2934,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1048.002",
             "attack_object_name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
@@ -2927,7 +2945,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1048.003",
             "attack_object_name": "Exfiltration Over Unencrypted Non-C2 Protocol",
@@ -2938,7 +2956,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1052",
             "attack_object_name": "Exfiltration Over Physical Medium",
@@ -2949,7 +2967,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1052.001",
             "attack_object_name": "Exfiltration over USB",
@@ -2960,7 +2978,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1070",
             "attack_object_name": "Indicator Removal",
@@ -2971,7 +2989,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1114",
             "attack_object_name": "Email Collection",
@@ -2982,7 +3000,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1114.001",
             "attack_object_name": "Local Email Collection",
@@ -2993,7 +3011,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1114.002",
             "attack_object_name": "Remote Email Collection",
@@ -3004,7 +3022,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1114.003",
             "attack_object_name": "Email Forwarding Rule",
@@ -3015,7 +3033,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1119",
             "attack_object_name": "Automated Collection",
@@ -3026,7 +3044,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1213",
             "attack_object_name": "Data from Information Repositories",
@@ -3037,7 +3055,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1213.006",
             "attack_object_name": "Databases",
@@ -3048,7 +3066,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1530",
             "attack_object_name": "Data from Cloud Storage",
@@ -3059,7 +3077,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1537",
             "attack_object_name": "Transfer Data to Cloud Account",
@@ -3070,7 +3088,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1552",
             "attack_object_name": "Unsecured Credentials",
@@ -3081,7 +3099,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1557",
             "attack_object_name": "Adversary-in-the-Middle",
@@ -3092,7 +3110,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1565",
             "attack_object_name": "Data Manipulation",
@@ -3103,7 +3121,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1565.001",
             "attack_object_name": "Stored Data Manipulation",
@@ -3114,7 +3132,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1565.002",
             "attack_object_name": "Transmitted Data Manipulation",
@@ -3125,7 +3143,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1567",
             "attack_object_name": "Exfiltration Over Web Service",
@@ -3136,7 +3154,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1567.002",
             "attack_object_name": "Exfiltration to Cloud Storage",
@@ -3147,7 +3165,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1567.004",
             "attack_object_name": "Exfiltration Over Webhook",
@@ -3158,7 +3176,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1602",
             "attack_object_name": "Data from Configuration Repository",
@@ -3169,7 +3187,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1649",
             "attack_object_name": "Steal or Forge Authentication Certificates",
@@ -3180,7 +3198,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1669",
             "attack_object_name": "Wi-Fi Networks",
@@ -3191,7 +3209,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1530",
             "attack_object_name": "Data from Cloud Storage",
@@ -3202,7 +3220,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1213.006",
             "attack_object_name": "Databases",
@@ -3213,7 +3231,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1048",
             "attack_object_name": "Exfiltration Over Alternative Protocol",
@@ -3224,7 +3242,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1567",
             "attack_object_name": "Exfiltration Over Web Service",
@@ -3235,7 +3253,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1567.002",
             "attack_object_name": "Exfiltration to Cloud Storage",
@@ -3246,7 +3264,7 @@
         },
         {
             "capability_id": "5.34",
-            "capability_description": "Protection of records",
+            "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
             "attack_object_id": "T1537",
             "attack_object_name": "Transfer Data to Cloud Account",
@@ -5659,7 +5677,7 @@
             "mapping_type": "mitigates",
             "attack_object_id": "T1114.003",
             "attack_object_name": "Email Forwarding Rule",
-            "capability_group": "8",
+            "capability_group": "5",
             "comments": "Use secure out-of-band authentication methods to verify the authenticity of critical actions initiated via email, such as password resets, financial transactions, or access requests.\n\n",
             "references": [],
             "status": "complete"
@@ -5670,7 +5688,7 @@
             "mapping_type": "mitigates",
             "attack_object_id": "T1114.002",
             "attack_object_name": "Remote Email Collection",
-            "capability_group": "8",
+            "capability_group": "5",
             "comments": "Use secure out-of-band authentication methods to verify the authenticity of critical actions initiated via email, such as password resets, financial transactions, or access requests.",
             "references": [],
             "status": "complete"
@@ -5681,7 +5699,7 @@
             "mapping_type": "mitigates",
             "attack_object_id": "T1114.001",
             "attack_object_name": "Local Email Collection",
-            "capability_group": "8",
+            "capability_group": "5",
             "comments": "Implement secure out-of-band alerts to notify security teams of unusual local email activities, such as mass forwarding or large attachments being sent, indicating potential data exfiltration attempts.",
             "references": [],
             "status": "complete"
@@ -5692,7 +5710,7 @@
             "mapping_type": "mitigates",
             "attack_object_id": "T1114",
             "attack_object_name": "Email Collection",
-            "capability_group": "8",
+            "capability_group": "5",
             "comments": "Use secure out-of-band authentication methods to verify the authenticity of critical actions initiated via email, such as password resets, financial transactions, or access requests. ",
             "references": [],
             "status": "complete"
@@ -5703,7 +5721,7 @@
             "mapping_type": "mitigates",
             "attack_object_id": "T1213.005",
             "attack_object_name": "Messaging Applications",
-            "capability_group": "8",
+            "capability_group": "5",
             "comments": "Implement secure out-of-band communication channels to use as an alternative to in-network chat applications during a security incident. ",
             "references": [],
             "status": "complete"
@@ -5714,7 +5732,7 @@
             "mapping_type": "mitigates",
             "attack_object_id": "T1213",
             "attack_object_name": "Data from Information Repositories",
-            "capability_group": "8",
+            "capability_group": "5",
             "comments": "Create plans for leveraging a secure out-of-band communications channel, rather than existing in-network chat applications, in case of a security incident. ",
             "references": [],
             "status": "complete"
@@ -6735,65 +6753,10 @@
             "capability_id": "8.13",
             "capability_description": "Information backup",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1565.001",
-            "attack_object_name": "Stored Data Manipulation",
+            "attack_object_id": "T1491.001",
+            "attack_object_name": "Internal Defacement",
             "capability_group": "8",
-            "comments": "Encrypting stored backups can restrict targeted alteration of their contents by an adversary who lacks access to the decryption keys.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.13",
-            "capability_description": "Information backup",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1565",
-            "attack_object_name": "Data Manipulation",
-            "capability_group": "8",
-            "comments": "Encrypting backup data can restrict an adversary's ability to make targeted changes to its contents when the adversary lacks the decryption keys.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.13",
-            "capability_description": "Information backup",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1530",
-            "attack_object_name": "Data from Cloud Storage",
-            "capability_group": "8",
-            "comments": "Encrypting sensitive backups in cloud storage can prevent an adversary who retrieves them from reading their contents if the adversary cannot access the decryption keys.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.13",
-            "capability_description": "Information backup",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1119",
-            "attack_object_name": "Automated Collection",
-            "capability_group": "8",
-            "comments": "Encrypting sensitive backup files can prevent automated collection of their usable contents when an adversary cannot access the decryption keys.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.13",
-            "capability_description": "Information backup",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1003.003",
-            "attack_object_name": "NTDS",
-            "capability_group": "8",
-            "comments": "Encrypting backups containing the Active Directory database can prevent an adversary from extracting credentials from those copies when the decryption keys remain inaccessible.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.13",
-            "capability_description": "Information backup",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1003",
-            "attack_object_name": "OS Credential Dumping",
-            "capability_group": "8",
-            "comments": "Encrypting backups containing operating system credential material can prevent an adversary who obtains a backup from extracting usable credentials, provided the decryption keys are inaccessible to the adversary.",
+            "comments": "Information backup can help mitigate internal defacement through restoring affected internal content from backups.",
             "references": [],
             "status": "complete"
         },
@@ -6804,7 +6767,7 @@
             "attack_object_id": "T1567.004",
             "attack_object_name": "Exfiltration Over Webhook",
             "capability_group": "8",
-            "comments": "A control that inspects and blocks unauthorized outbound sensitive content can interrupt a transfer to an external webhook endpoint.",
+            "comments": "Data leakage prevention can help prevent exfiltration through blocking sensitive data uploads to web services.",
             "references": [],
             "status": "complete"
         },
@@ -6815,7 +6778,7 @@
             "attack_object_id": "T1567",
             "attack_object_name": "Exfiltration Over Web Service",
             "capability_group": "8",
-            "comments": "\"Blocking unauthorized uploads of identifiable sensitive information can prevent its exfiltration through an external web service.",
+            "comments": "Data leakage prevention can help prevent exfiltration through blocking sensitive data uploads to web services.",
             "references": [],
             "status": "complete"
         },
@@ -6826,7 +6789,7 @@
             "attack_object_id": "T1537",
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "8",
-            "comments": "Restrictions on unauthorized sharing or transfer of identified sensitive data can prevent its movement to an adversary-controlled cloud account when the relevant cloud operation is covered.",
+            "comments": "Data leakage prevention can help prevent unauthorized data transfers through blocking external sharing of sensitive information.",
             "references": [],
             "status": "complete"
         },
@@ -6837,7 +6800,7 @@
             "attack_object_id": "T1052.001",
             "attack_object_name": "Exfiltration over USB",
             "capability_group": "8",
-            "comments": "Blocking the copying of sensitive data to USB storage can prevent exfiltration using those devices.",
+            "comments": "Data leakage prevention can help prevent exfiltration through blocking sensitive data from being copied to USB devices.",
             "references": [],
             "status": "complete"
         },
@@ -6848,7 +6811,7 @@
             "attack_object_id": "T1052",
             "attack_object_name": "Exfiltration Over Physical Medium",
             "capability_group": "8",
-            "comments": "Restricting transfers of sensitive data to external storage devices can prevent adversaries from carrying that data away on removable media.",
+            "comments": "Data leakage prevention can help prevent exfiltration through blocking sensitive data from being copied to physical media.",
             "references": [],
             "status": "complete"
         },
@@ -6870,7 +6833,7 @@
             "attack_object_id": "T1048.002",
             "attack_object_name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
             "capability_group": "8",
-            "comments": "Endpoint or service controls can block an unauthorized upload of identified sensitive data before or after transport encryption is applied.",
+            "comments": "Data leakage prevention can help prevent exfiltration through blocking sensitive data uploads via web browsers.",
             "references": [],
             "status": "complete"
         },
@@ -6881,7 +6844,7 @@
             "attack_object_id": "T1048",
             "attack_object_name": "Exfiltration Over Alternative Protocol",
             "capability_group": "8",
-            "comments": "Controls that stop unauthorized transfers of identified sensitive information can interrupt exfiltration over a separate network protocol when the transfer is within their coverage.",
+            "comments": "Data leakage prevention can help prevent exfiltration through blocking sensitive data uploads via web browsers.",
             "references": [],
             "status": "complete"
         },
@@ -6892,7 +6855,7 @@
             "attack_object_id": "T1041",
             "attack_object_name": "Exfiltration Over C2 Channel",
             "capability_group": "8",
-            "comments": "Blocking identifiable sensitive content in outbound communications can prevent its transfer over a command and control channel when the content is accessible to inspection.",
+            "comments": "Blocking identifiable sensitive content in outbound communications can prevent its transfer over a command and control channel via unencrypted protocols.",
             "references": [],
             "status": "complete"
         },
@@ -6900,10 +6863,10 @@
             "capability_id": "8.12",
             "capability_description": "Data leakage prevention",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1005",
-            "attack_object_name": "Data from Local System",
+            "attack_object_id": "T1025",
+            "attack_object_name": "Data from Removable Media",
             "capability_group": "8",
-            "comments": "Endpoint controls that block unauthorized copying of identified sensitive data can disrupt its collection from local files or databases, where the attempted operation is covered by the policy.",
+            "comments": "Data leakage prevention can help mitigate unauthorized data collection through restricting access to sensitive data on removable media.",
             "references": [],
             "status": "complete"
         },
@@ -6911,10 +6874,10 @@
             "capability_id": "8.11",
             "capability_description": "Data masking",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1552",
-            "attack_object_name": "Unsecured Credentials",
+            "attack_object_id": "T1119",
+            "attack_object_name": "Automated Collection",
             "capability_group": "8",
-            "comments": "Encrypting sensitive credentials before storage can prevent an adversary who lacks the decryption key from obtaining usable credentials from exposed data.",
+            "comments": "Data masking can help mitigate exposure of sensitive information through obscuring sensitive data values.",
             "references": [],
             "status": "complete"
         },
@@ -7585,7 +7548,7 @@
             "attack_object_id": "T1496.004",
             "attack_object_name": "Cloud Service Hijacking",
             "capability_group": "8",
-            "comments": "Monitoring abnormal cloud service consumption and quota utilization can help identify adversaries abusing hosted services for unauthorized workloads.",
+            "comments": "Monitoring abnormal cloud service consumption and quota utilization can help identify and restrict adversaries abusing hosted services for unauthorized workloads.",
             "references": [],
             "status": "complete"
         },
@@ -7596,7 +7559,7 @@
             "attack_object_id": "T1496.003",
             "attack_object_name": "SMS Pumping",
             "capability_group": "8",
-            "comments": "Monitoring messaging service consumption for abnormal request volumes can help identify fraudulent generation of SMS traffic.",
+            "comments": "Monitoring messaging service consumption for abnormal request volumes can help identify and limit fraudulent generation of SMS traffic.",
             "references": [],
             "status": "complete"
         },
@@ -7607,7 +7570,7 @@
             "attack_object_id": "T1496.002",
             "attack_object_name": "Bandwidth Hijacking",
             "capability_group": "8",
-            "comments": "Network utilization monitoring and bandwidth restrictions can help identify and constrain unauthorized consumption associated with proxyjacking and botnet activity.",
+            "comments": "Capacity management can help mitigate bandwidth hijacking through enforcing bandwidth usage limits.",
             "references": [],
             "status": "complete"
         },
@@ -7618,7 +7581,7 @@
             "attack_object_id": "T1496.001",
             "attack_object_name": "Compute Hijacking",
             "capability_group": "8",
-            "comments": "Sustained anomalies in processor and memory utilization can help identify unauthorized resource-intensive workloads, such as cryptocurrency mining.",
+            "comments": "Capacity management can help mitigate compute hijacking through enforcing resource consumption limits.",
             "references": [],
             "status": "complete"
         },
@@ -7629,7 +7592,7 @@
             "attack_object_id": "T1496",
             "attack_object_name": "Resource Hijacking",
             "capability_group": "8",
-            "comments": "Monitoring abnormal resource consumption can help identify unauthorized workloads that exploit organizational computing infrastructure.",
+            "comments": "Capacity management can help mitigate resource hijacking through enforcing resource consumption limits.",
             "references": [],
             "status": "complete"
         },
@@ -7640,18 +7603,7 @@
             "attack_object_id": "T1499.003",
             "attack_object_name": "Application Exhaustion Flood",
             "capability_group": "8",
-            "comments": "Optimizing resource-intensive application operations can reduce the effectiveness of repeated malicious requests intended to exhaust processing resources.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "8.6",
-            "capability_description": "Capacity management",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1499.003",
-            "attack_object_name": "Application Exhaustion Flood",
-            "capability_group": "8",
-            "comments": "Optimizing resource-intensive application operations can reduce the effectiveness of repeated malicious requests intended to exhaust processing resources.",
+            "comments": "Capacity management can help mitigate application exhaustion through limiting resource-intensive requests.",
             "references": [],
             "status": "complete"
         },
@@ -7662,7 +7614,7 @@
             "attack_object_id": "T1499.002",
             "attack_object_name": "Service Exhaustion Flood",
             "capability_group": "8",
-            "comments": "Dynamic resource allocation and service performance monitoring can reduce susceptibility to excessive requests intended to overwhelm network services.",
+            "comments": "Capacity management can help mitigate service exhaustion through limiting resource consumption and scaling service capacity.",
             "references": [],
             "status": "complete"
         },
@@ -7695,7 +7647,7 @@
             "attack_object_id": "T1498.002",
             "attack_object_name": "Reflection Amplification",
             "capability_group": "8",
-            "comments": "Abnormal inbound traffic volumes can be detected through network utilization monitoring, while scalable infrastructure can help absorb amplified traffic.",
+            "comments": "Capacity management can help mitigate bandwidth exhaustion caused by amplified network traffic.",
             "references": [],
             "status": "complete"
         },
@@ -7706,7 +7658,7 @@
             "attack_object_id": "T1498.001",
             "attack_object_name": "Direct Network Flood",
             "capability_group": "8",
-            "comments": "Bandwidth throttling and scalable network infrastructure can reduce the effectiveness of high-volume flooding attacks against targeted services.",
+            "comments": "Capacity management can help mitigate network flooding through scaling network capacity and limiting traffic consumption.",
             "references": [],
             "status": "complete"
         },
@@ -7717,7 +7669,7 @@
             "attack_object_id": "T1498",
             "attack_object_name": "Network Denial of Service",
             "capability_group": "8",
-            "comments": "Monitoring network utilization and dynamically scaling network infrastructure can help detect malicious traffic surges and withstand bandwidth exhaustion attacks.",
+            "comments": "Monitoring network utilization and dynamically scaling network infrastructure can help detect malicious traffic surges and manage network bandwidth capacity.",
             "references": [],
             "status": "complete"
         },
@@ -9665,6 +9617,76 @@
         {
             "capability_id": "5.11",
             "capability_description": "Return of assets",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.9",
+            "capability_description": "Inventory of information and other associated assets",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.3",
+            "capability_description": "Segregation of duties",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.8",
+            "capability_description": "Information security in project management",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.7",
+            "capability_description": "Threat intelligence",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.6",
+            "capability_description": "Contact with special interest groups",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.5",
+            "capability_description": "Contact with authorities",
+            "mapping_type": "non_mappable",
+            "attack_object_id": null,
+            "attack_object_name": null,
+            "capability_group": "5",
+            "references": [],
+            "status": "non_mappable"
+        },
+        {
+            "capability_id": "5.4",
+            "capability_description": "Management responsibilities",
             "mapping_type": "non_mappable",
             "attack_object_id": null,
             "attack_object_name": null,
