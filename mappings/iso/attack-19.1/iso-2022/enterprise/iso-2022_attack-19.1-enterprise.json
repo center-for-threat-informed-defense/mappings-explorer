@@ -9,7 +9,7 @@
         "contact": null,
         "organization": null,
         "creation_date": "12/08/2026",
-        "last_update": "12/14/2026",
+        "last_update": "12/17/2026",
         "mapping_types": {
             "mitigates": {
                 "name": "mitigates",
@@ -27,7 +27,7 @@
             "8": "Technological"
         }
     },
-        "mapping_objects": [
+    "mapping_objects": [
         {
             "capability_id": "8.1",
             "capability_description": "User endpoint devices",
@@ -2928,7 +2928,7 @@
             "attack_object_id": "T1048",
             "attack_object_name": "Exfiltration Over Alternative Protocol",
             "capability_group": "5",
-            "comments": "DLP to protect PII from exfiltration.",
+            "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
             "references": [],
             "status": "complete"
         },
@@ -3060,7 +3060,7 @@
             "attack_object_id": "T1213.006",
             "attack_object_name": "Databases",
             "capability_group": "5",
-            "comments": "Encryption to protect PII from unauthorized disclosure.",
+            "comments": "Privacy and PII obligations may require access restrictions or encryption of data being stored and collected from certicertaina databases ",
             "references": [],
             "status": "complete"
         },
@@ -3071,7 +3071,7 @@
             "attack_object_id": "T1530",
             "attack_object_name": "Data from Cloud Storage",
             "capability_group": "5",
-            "comments": "Encryption to protect PII from unauthorized disclosure.",
+            "comments": "Privacy and PII obligations may require access restrictions or encryption of data being collected from cloud storage objects. ",
             "references": [],
             "status": "complete"
         },
@@ -3082,7 +3082,7 @@
             "attack_object_id": "T1537",
             "attack_object_name": "Transfer Data to Cloud Account",
             "capability_group": "5",
-            "comments": "DLP to protect PII from exfiltration.",
+            "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized transfer attempts. ",
             "references": [],
             "status": "complete"
         },
@@ -3145,21 +3145,10 @@
             "capability_id": "5.34",
             "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1567",
-            "attack_object_name": "Exfiltration Over Web Service",
-            "capability_group": "5",
-            "comments": "DLP to protect PII from exfiltration.",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.34",
-            "capability_description": "Privacy and protection of PII",
-            "mapping_type": "mitigates",
             "attack_object_id": "T1567.002",
             "attack_object_name": "Exfiltration to Cloud Storage",
             "capability_group": "5",
-            "comments": "DLP to protect PII from exfiltration.",
+            "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
             "references": [],
             "status": "complete"
         },
@@ -3211,65 +3200,10 @@
             "capability_id": "5.34",
             "capability_description": "Privacy and protection of PII",
             "mapping_type": "mitigates",
-            "attack_object_id": "T1530",
-            "attack_object_name": "Data from Cloud Storage",
-            "capability_group": "5",
-            "comments": "Privacy and PII obligations may require access restrictions or encryption of data being collected from cloud storage objects. ",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.34",
-            "capability_description": "Privacy and protection of PII",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1213.006",
-            "attack_object_name": "Databases",
-            "capability_group": "5",
-            "comments": "Privacy and PII obligations may require access restrictions or encryption of data being stored and collected from certicertaina databases ",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.34",
-            "capability_description": "Privacy and protection of PII",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1048",
-            "attack_object_name": "Exfiltration Over Alternative Protocol",
-            "capability_group": "5",
-            "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.34",
-            "capability_description": "Privacy and protection of PII",
-            "mapping_type": "mitigates",
             "attack_object_id": "T1567",
             "attack_object_name": "Exfiltration Over Web Service",
             "capability_group": "5",
             "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.34",
-            "capability_description": "Privacy and protection of PII",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1567.002",
-            "attack_object_name": "Exfiltration to Cloud Storage",
-            "capability_group": "5",
-            "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized exfiltration attempts. ",
-            "references": [],
-            "status": "complete"
-        },
-        {
-            "capability_id": "5.34",
-            "capability_description": "Privacy and protection of PII",
-            "mapping_type": "mitigates",
-            "attack_object_id": "T1537",
-            "attack_object_name": "Transfer Data to Cloud Account",
-            "capability_group": "5",
-            "comments": "DLP could protect certain PII tagged data against certain types of unapproved/unauthorized transfer attempts. ",
             "references": [],
             "status": "complete"
         },
