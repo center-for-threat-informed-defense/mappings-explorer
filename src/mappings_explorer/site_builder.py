@@ -133,6 +133,7 @@ def parse_capability_groups(
         or project.id == "cri_profile"
         or project.id == "csa_ccm"
         or project.id == "cis"
+        or project.id == "iso"
     ):
         # if the project has non mappable comments and we are therefore building the
         # capability page even though it is non_mappable, get non_mappable capabilities'
@@ -310,6 +311,10 @@ def build_external_landing(
         info_box_headers = [
             ("comments", "Comments"),
             ("references", "References"),
+        ]
+    if project.id == "iso":
+        info_box_headers = [
+            ("comments", "Comments"),
         ]
     if (
         project.id == "azure"
@@ -1689,6 +1694,14 @@ def build_about_pages(url_prefix: str, breadcrumbs: list):
         breadcrumbs=methodology_breadcrumbs,
         template_path="methodology/csa_ccm_scope.html.j2",
         title="CSA CCM Mapping Scope",
+    )
+
+    build_about_page(
+        url_prefix=url_prefix,
+        url_suffix="about/methodology/iso-scope",
+        breadcrumbs=methodology_breadcrumbs,
+        template_path="methodology/iso_scope.html.j2",
+        title="ISO Mapping Scope",
     )
 
     build_about_page(

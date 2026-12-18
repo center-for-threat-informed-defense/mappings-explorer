@@ -179,8 +179,10 @@ def sanity_check_mappings(parsed_mappings):
     )
     if not all_capability_groups_used:
         logger.warning(
-            "The following groups are not used "
-            "by the mapping objects: {extra_capability_groups}",
+            (
+                "The following groups are not used "
+                "by the mapping objects: {extra_capability_groups}"
+            ),
             extra_capability_groups=extra_capability_groups,
         )
         # unused capability groups are eliminated in exported file
@@ -199,8 +201,10 @@ def sanity_check_mappings(parsed_mappings):
         [None]
     ):
         logger.error(
-            "The following groups are referenced by mapping "
-            "objects but aren't defined in 'metadata': {missing_capability_groups}",
+            (
+                "The following groups are referenced by mapping "
+                "objects but aren't defined in 'metadata': {missing_capability_groups}"
+            ),
             missing_capability_groups=missing_capability_groups,
         )
         sys.exit(1)
@@ -245,8 +249,10 @@ def sanity_check_mappings(parsed_mappings):
         and missing_mapping_types != set(["non_mappable"])
     ):
         logger.error(
-            "The following mapping types are referenced by mapping "
-            "objects but are not defined in 'metadata': {missing_mapping_types}",
+            (
+                "The following mapping types are referenced by mapping "
+                "objects but are not defined in 'metadata': {missing_mapping_types}"
+            ),
             missing_mapping_types=missing_mapping_types,
         )
         sys.exit(1)

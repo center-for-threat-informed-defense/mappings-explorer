@@ -1,0 +1,98 @@
+{% extends "base.html.j2" %}
+
+{% block content %}
+<section class="header-container">
+    <div class="container ">
+        {% include "_breadcrumbs.html.j2" %}
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h1 class="text-center">ISO/IEC 27001 <span class="highlight">MAPPING SCOPE</span></h1>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services-cards gray-bg">
+    <div class="container col-lg-8 offset-lg-2">
+
+        <div class="section-header">
+            <h2>Scope Overview</h2>
+        </div>
+
+        <p>
+            Scoping decisions for mapping <a href="{{url_prefix}}external/iso">ISO/IEC 27001 Annex A security controls</a>, derived from ISO/IEC 27002, are documented below. These scoping decisions were used for control review and selection for mapping according to the
+         <a href="/about/methodology/methodology/">Mapping Methodology</a>.
+        </p>
+    </div>
+</section>
+
+<section class="services-cards">
+    <div class="container col-lg-8 offset-lg-2">
+
+        <div class="section-header">
+            <h2><span class="highlight">General</span> Scoping Decisions</h2>
+        </div>
+        <dl>
+            <dt>Operational vs. Policy and Procedural Controls</dt>
+            <dd>
+                This effort is focused on the technical and operational elements of the controls and did not take into account the management elements that are often focused on organization specific policies and procedures. This decision was made because management specific capabilities are policy-based, and the intent of this effort was focusing on technical and operation capabilities that correlate to ATT&CK mitigations, techniques, and sub-techniques.
+            </dd>
+            <dt>Mitigation vs. Monitoring</dt>
+            <dd>
+                Capabilities that may only monitor adversary behaviors are out of scope. The focus of this effort is on technical capabilities that mitigate adversary techniques and sub-techniques. Consideration is not given for the potential that an adversary might be dissuaded or change their tactics to try and avoid detection if they thought activity was being monitored.             </dd>
+            <dt>Controls vs.Safeguards</dt>
+            <dd>
+                This effort focuses on system-specific technical mitigations (e.g., block USB devices, perform data backups) and capabilities that support those mitigations rather than other, non-technical methods of mitigation (e.g., permit physical access to systems, develop a backup policy).
+            </dd>
+            <dt><a href="https://attack.mitre.org/mitigations/M1056" target="_blank">Pre-compromise Mitigation</a></dt>
+            <dd>
+                Those techniques only associated with the Pre-compromise Mitigation are excluded. These apply to techniques occurring before an adversary gains Initial Access, such as Reconnaissance and Resource Development techniques, and are considered out of scope.
+            </dd>
+        </dl>
+    </div>
+</section>
+
+<section class="services-cards">
+    <div class="container col-lg-8 offset-lg-2">
+
+        <div class="section-header">
+            <h2><span class="highlight">ISO/IEC 27001</span> Scoping Decisions</h2>
+        </div>
+        <p>
+            The ISO/IEC 27001 Control scoping decisions are captured below at the ISO/IEC categorization level along with our rationale for controls in those categories being in or out of scope. The controls are categorized in four themes: Organizational, People, Physical, and Technological.
+        </p>
+        <table class="table">
+            <tr>
+                <th>Clause</th>
+                <th>Control Theme</th>
+                <th>In Scope</th>
+                <th>Rationale</th>
+            </tr>
+            <tr>
+                 <td>5</td>
+                <td>Organizational</td>
+                <td>Partial</td>
+                <td>Controls providing technical or operational mitigations are in scope; while controls focused solely on governance, policies, and procedures are out of scope. </td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>People</td>
+                <td>No</td>
+                <td>Controls focus on personnel, information security responsibilities, awareness, and working practices rather than technical capabilities that mitigate adversary behaviors. </td>
+            </tr>
+           <tr>
+                <td>7</td>
+                <td>Physical</td>
+                <td>Partial</td>
+                <td>Controls that are exclusively focused on the physical protection of assets, facilities, and environments are out of scope; the control providing technical mitigations in scope. </td>
+            </tr>
+            <tr>
+                 <td>8</td>
+                <td>Technological </td>
+                <td>Partial</td>
+                <td>Controls concerning technology and technical safeguards for protecting information and associated assets are in scope; controls that do not are out of scope. </td>
+            </tr>
+        </table>
+    </div>
+</section>
+{% endblock content %}

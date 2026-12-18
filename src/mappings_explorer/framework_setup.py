@@ -27,6 +27,7 @@ class ExternalControl:
     capability_groups = []
     mappings = []
     capabilities = []
+    display_capability_name: bool = False
     non_mappables = []
     has_non_mappables = True
     has_non_mappable_comments = False
@@ -431,7 +432,9 @@ def load_projects():
             "label": "Mapping Scope",
         },
         {
-            "link": "http://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4",
+            "link": (
+                "http://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4"
+            ),
             "label": "CSA CCM (External link)",
             "external": True,
         },
@@ -479,7 +482,45 @@ def load_projects():
     cis.has_non_mappable_comments = False
     cis.has_non_mappables = False
 
+    iso = ExternalControl()
+    iso.id = "iso"
+    iso.label = "ISO/IEC 27001"
+    iso.description = (
+        "\n    ISO/IEC 27001 is an international standard for establishing, "
+        "implementing, maintaining, and continually improving an information security "
+        "management system (ISMS). The Annex A security controls, derived from ISO/IEC "
+        "27002, support the management of information security risk. These mappings "
+        "connect ISO/IEC 27001 security controls to real-world adversary behaviors as "
+        "described in the MITRE ATT&CK® knowledge base. This connection enables "
+        "organizations to integrate threat intelligence into the ISMS risk assessment "
+        "and treatment process, identify potential gaps in security control coverage, "
+        "and inform the selection and implementation of security controls.\n    "
+    )
+    iso.attackDomains = ["Enterprise"]
+    iso.attackDomain = csa_ccm.attackDomains[0]
+    iso.attackVersions = ["19.1"]
+    iso.attackVersion = csa_ccm.attackVersions[0]
+    iso.versions = ["2022"]
+    iso.validVersions = [
+        ("2022", "19.1", "Enterprise"),
+    ]
+    iso.mappings = []
+    iso.resources = [
+        {
+            "link": "about/methodology/",
+            "label": "Mapping Methodology",
+        },
+        {
+            "link": "about/methodology/iso-scope/",
+            "label": "Mapping Scope",
+        },
+    ]
+    iso.has_non_mappable_comments = False
+    iso.has_non_mappables = False
+    iso.display_capability_name = True
+
     projects = [
+        iso,
         cis,
         csa_ccm,
         cri_profile,
@@ -588,6 +629,8 @@ def get_description_location(
         folder_name = DATA_DIR / "csa_ccm"
     elif project.id == "cis":
         folder_name = DATA_DIR / "cis"
+    elif project.id == "iso":
+        folder_name = DATA_DIR / "iso"
 
     file_name = folder_name / f"{project.id}-{version}_descriptions.json"
     if group:
